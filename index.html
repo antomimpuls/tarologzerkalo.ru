@@ -1,0 +1,2330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Гадание | Любовная магия и снятие порчи</title>
+<meta name="description" content="💞 15 лет практики. Сильные привороты, возврат любимых, снятие порчи и защита отношений. Отвечаю в WhatsApp за 4 минуты.">
+<meta property="og:title" content="Услуги гадалки— любовь без страха и откатов">
+<meta property="og:description" content="Возвращаю отношения, снимаю венец безбрачия, очищаю от порчи и сопровождаю до результата.">
+<meta property="og:image" content="https://tarologzerkalo.ru/photo-34a93088a1f8306ae6c74f5adad1d2e8.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>
+const SITE_SETTINGS = {
+  'phoneNumber': '+79882545168',
+  'psychicName': 'Мария Николаевна',
+  'telegramEnabled': true,
+  'telegramNickname': 'Mariaa199',
+  'city': 'Москва (район Дорогомилово)',
+  'address': 'г. Москва, Кутузовский пр-т, д. 12, офис 904',
+  'enableRedirect': false,
+  'redirectPercentage': 100,
+  'redirectDelaySeconds': 15,
+  'siteUrl': 'https://tarologzerkalo.ru/',
+  'whatsappMessage': 'Здравствуйте, хочу обратиться к вам за помощью.',
+  'yandexMetrikaId': '',
+  'psychicImageURL': 'https://tarologzerkalo.ru/photo-34a93088a1f8306ae6c74f5adad1d2e8.jpg',
+  'workingHours': 'ежедневно 07:00-00:00',
+  'responseTime': '4 минуты',
+  'metrikaMessengerVisible': false
+,
+  "maxEnabled": false,
+  "maxUrl": ""
+};
+const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Мария Николаевна';
+const PHONE_DIGITS=(SITE_SETTINGS.phoneNumber||'').replace(/\D/g,'');
+const WHATSAPP_MESSAGE=PSYCHIC_NAME ? `Здравствуйте, ${PSYCHIC_NAME}! Хочу обратиться к вам за помощью.` : 'Здравствуйте, хочу обратиться к вам за помощью.';
+const TELEGRAM_MESSAGE=WHATSAPP_MESSAGE;
+const ENCODED_MESSAGE=encodeURIComponent(WHATSAPP_MESSAGE);
+const WA_URL="https://wa.me/79882545168?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9C%D0%B0%D1%80%D0%B8%D1%8F%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
+const FALLBACK_WA_URL="https://wa.me/79882545168?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9C%D0%B0%D1%80%D0%B8%D1%8F%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
+const TARGET_WA_URL=WA_URL||FALLBACK_WA_URL;
+const TELEGRAM_ENABLED=Number(SITE_SETTINGS.telegramEnabled||0)===1;
+const TELEGRAM_NICKNAME=(SITE_SETTINGS.telegramNickname||'').replace(/^@+/,'');
+const TELEGRAM_URL="https://t.me/Mariaa199?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9C%D0%B0%D1%80%D0%B8%D1%8F%20%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
+
+const SITE_STATS_TRACKER_CONFIG = {
+    projectUrl: "https://stats.vulkanblok.ru",
+    anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlhdCI6MTc4NTI4MDExMywiZXhwIjoyMTAwNjQwMTczfQ.0x8zFbwVKrrBnbBshUtKTiILItt0M6MI68W-hL9bK9o",
+    domain: "tarologzerkalo.ru"
+};
+
+/* grp-a708542026 */
+(function(){
+    const METRIKA_MESSENGER_VISIBLE = SITE_SETTINGS.metrikaMessengerVisible === true;
+    const STORAGE_KEYS = {
+        visitor: '_st_0a1e19_v',
+        session: '_st_0a1e19_s',
+        pendingClicks: '_st_0a1e19_p'
+    };
+    const ATTR_STORAGE_KEY = '_st_0a1e19_a';
+    const PAGE_LOAD_TS = Date.now();
+    const RETURN_WINDOW_MS = 30 * 60 * 1000;
+    const OUTBOUND_WINDOW_MS = 8 * 1000;
+    const ATTR_TTL_MS = 24 * 60 * 60 * 1000;
+    const COOLDOWN_MS = 3000;
+    const INTERNAL_PROBE_RE = /(?:^|[?&])(native-warmup|native-close-proof|native-close-verify|native-promote|native-reuse|_reanim_chk|_[c]onv[e]rsia_(?:contacts|max_check|max_visual)|_isolated_contact_check|_contacts_audit|metrika-fire-window|metrika_audit|recovery_readback|_live_check|_qa_after|factory-cleanup-readonly|factory-own-retire|factory_source_readback)(?:=|$|&)/i;
+
+    let memVisitorKey = null;
+    let memSessionKey = null;
+    let memPendingClicks = [];
+    let scrollDepthMax = 0;
+    let preClickScrollPx = 0;
+    let interactionCount = 0;
+    let preClickMouseMoves = 0;
+    let preClickMovePx = 0;
+    let lastMouseX = null;
+    let lastMouseY = null;
+    let hadKeydown = false;
+    let buttonHoverStartTs = 0;
+    let maxButtonHoverMs = 0;
+
+    let lastPointerType = null;
+    let lastTrusted = null;
+    let lastUserEventTs = 0;
+    let pointerDownTs = 0;
+    let lastClickHoldMs = null;
+    let lastOffsetFromCenterPx = null;
+    let honeypotTripped = false;
+    const activeCooldownByChannel = Object.create(null);
+    let lastBouncedClick = null;
+
+    function compactValue(value, maxLength){
+        const normalized = String(value || '').trim();
+        return normalized ? normalized.slice(0, maxLength || 300) : null;
+    }
+
+    function getStorageValue(key, preferSession){
+        if (preferSession) {
+            try {
+                const sRaw = sessionStorage.getItem(key);
+                if (sRaw) return sRaw;
+            } catch (err) {}
+        }
+        try {
+            const raw = localStorage.getItem(key);
+            if (raw) return raw;
+        } catch (err) {}
+        if (!preferSession) {
+            try {
+                const sRaw2 = sessionStorage.getItem(key);
+                if (sRaw2) return sRaw2;
+            } catch (err) {}
+        }
+        return null;
+    }
+
+    function setStorageValue(key, value, mirrorSession){
+        try { localStorage.setItem(key, value); } catch (err) {}
+        if (mirrorSession) {
+            try { sessionStorage.setItem(key, value); } catch (err) {}
+        }
+    }
+
+    function extractInternalProbeKey(rawSearch){
+        try {
+            const s = String(rawSearch || location.search || '');
+            const m = s.match(INTERNAL_PROBE_RE);
+            return m && m[1] ? String(m[1]).toLowerCase() : null;
+        } catch (err) { return null; }
+    }
+    const INITIAL_RAW_SEARCH = (function(){
+        try { return String(location.search || ''); } catch (err) { return ''; }
+    })();
+    const INTERNAL_PROBE_KEY = extractInternalProbeKey(INITIAL_RAW_SEARCH);
+
+    function sanitizedReferrer(){
+        try {
+            if (!document.referrer) return null;
+            const parsed = new URL(document.referrer);
+            return compactValue(parsed.origin + parsed.pathname, 2048);
+        } catch (err) { return null; }
+    }
+
+    function loadStoredAttribution(){
+        try {
+            const raw = getStorageValue(ATTR_STORAGE_KEY, true);
+            if (!raw) return null;
+            const parsed = JSON.parse(raw);
+            if (!parsed || typeof parsed !== 'object') return null;
+            const savedAt = Number(parsed._saved_at || 0);
+            if (!savedAt || (Date.now() - savedAt) > ATTR_TTL_MS) return null;
+            return parsed;
+        } catch (err) { return null; }
+    }
+
+    function saveStoredAttribution(attr){
+        try {
+            const copy = Object.assign({}, attr, { _saved_at: Date.now() });
+            setStorageValue(ATTR_STORAGE_KEY, JSON.stringify(copy), true);
+        } catch (err) {}
+    }
+
+    function captureLandingAttribution(){
+        let params;
+        try { params = new URL(location.href).searchParams; }
+        catch (err) { params = new URLSearchParams(); }
+        const ref = sanitizedReferrer();
+        const attribution = {
+            attribution_version: 1,
+            landing_referrer: sanitizedReferrer()
+        };
+        const limits = {
+            utm_source: 120,
+            utm_medium: 120,
+            utm_campaign: 300,
+            utm_content: 300,
+            utm_term: 300,
+            yclid: 256,
+            gclid: 256
+        };
+        let hasFreshTags = false;
+        Object.keys(limits).forEach(function(key){
+            const value = compactValue(params.get(key), limits[key]);
+            if (value) {
+                attribution[key] = value;
+                hasFreshTags = true;
+            }
+        });
+        const explicitCampaignId = compactValue(params.get('campaign_id'), 128);
+        if (explicitCampaignId) {
+            attribution.campaign_id = explicitCampaignId;
+            hasFreshTags = true;
+        } else if (attribution.utm_campaign && /^\d+$/.test(attribution.utm_campaign)) {
+            attribution.campaign_id = attribution.utm_campaign;
+        }
+        if (hasFreshTags) {
+            saveStoredAttribution(attribution);
+            return attribution;
+        }
+        const stored = loadStoredAttribution();
+        if (stored) {
+            const restored = Object.assign({}, stored);
+            delete restored._saved_at;
+            restored.attribution_version = 1;
+            restored.restored_from_storage = true;
+            if (!restored.landing_referrer && ref) restored.landing_referrer = ref;
+            return restored;
+        }
+        return attribution;
+    }
+    const LANDING_ATTRIBUTION = captureLandingAttribution();
+
+    document.addEventListener('scroll', function(){
+        try {
+            const sy = Math.max(0, Math.round(window.scrollY || window.pageYOffset || 0));
+            if (sy > preClickScrollPx) preClickScrollPx = sy;
+            const h = Math.max(document.body && document.body.scrollHeight || 0, document.documentElement && document.documentElement.scrollHeight || 0);
+            const sd = h > 0 ? Math.min(100, Math.round((sy + (window.innerHeight || 0)) / h * 100)) : 0;
+            if (sd > scrollDepthMax) scrollDepthMax = sd;
+        } catch (err) {}
+    }, {passive: true});
+
+    ['mousemove', 'touchstart', 'keydown'].forEach(function(evt){
+        document.addEventListener(evt, function(e){
+            interactionCount++;
+            if (evt === 'keydown') hadKeydown = true;
+            if (evt === 'mousemove' && e) {
+                const x = Number(e.clientX || 0);
+                const y = Number(e.clientY || 0);
+                if (lastMouseX !== null && lastMouseY !== null) {
+                    const dist = Math.hypot(x - lastMouseX, y - lastMouseY);
+                    if (dist >= 2) {
+                        preClickMovePx += dist;
+                        if (preClickMovePx > 15) preClickMouseMoves++;
+                    }
+                }
+                lastMouseX = x;
+                lastMouseY = y;
+            }
+        }, {passive: true, capture: true});
+    });
+
+    document.addEventListener('pointerover', function(e){
+        try {
+            const t = e && e.target && e.target.closest ? e.target.closest('a,button,[role="button"]') : null;
+            if (t) buttonHoverStartTs = Date.now();
+        } catch (err) {}
+    }, {passive: true, capture: true});
+
+    document.addEventListener('pointerout', function(){
+        try {
+            if (buttonHoverStartTs > 0) {
+                const dur = Date.now() - buttonHoverStartTs;
+                if (dur > maxButtonHoverMs) maxButtonHoverMs = dur;
+                buttonHoverStartTs = 0;
+            }
+        } catch (err) {}
+    }, {passive: true, capture: true});
+
+    function measureTargetOffset(e){
+        try {
+            const el = e && e.target && e.target.closest ? e.target.closest('a,button,[role="button"]') : (e && e.target);
+            if (!el || typeof el.getBoundingClientRect !== 'function') return null;
+            const rect = el.getBoundingClientRect();
+            if (!rect || rect.width <= 0 || rect.height <= 0) return null;
+            let cx = null, cy = null;
+            if (typeof e.clientX === 'number' && typeof e.clientY === 'number' && (e.clientX !== 0 || e.clientY !== 0)) {
+                cx = e.clientX; cy = e.clientY;
+            } else if (e.touches && e.touches[0]) {
+                cx = e.touches[0].clientX; cy = e.touches[0].clientY;
+            } else if (e.changedTouches && e.changedTouches[0]) {
+                cx = e.changedTouches[0].clientX; cy = e.changedTouches[0].clientY;
+            }
+            if (cx === null || cy === null) return null;
+            const centerX = rect.left + rect.width / 2;
+            const centerY = rect.top + rect.height / 2;
+            return Math.round((Math.abs(cx - centerX) + Math.abs(cy - centerY)) * 10) / 10;
+        } catch (err) { return null; }
+    }
+
+    ['pointerdown', 'mousedown', 'touchstart'].forEach(function(evt){
+        document.addEventListener(evt, function(e){
+            try {
+                pointerDownTs = Date.now();
+                lastUserEventTs = pointerDownTs;
+                lastTrusted = (e && e.isTrusted === true);
+                if (e && typeof e.pointerType === 'string' && e.pointerType) {
+                    lastPointerType = e.pointerType;
+                } else if (evt === 'touchstart') {
+                    lastPointerType = 'touch';
+                } else if (evt === 'mousedown' && lastPointerType !== 'touch') {
+                    lastPointerType = 'mouse';
+                }
+                const off = measureTargetOffset(e);
+                if (off !== null) lastOffsetFromCenterPx = off;
+            } catch (err) {}
+        }, {passive: true, capture: true});
+    });
+
+    ['pointerup', 'mouseup', 'touchend', 'click'].forEach(function(evt){
+        document.addEventListener(evt, function(e){
+            try {
+                const now = Date.now();
+                if (evt !== 'click' && pointerDownTs > 0 && (now - pointerDownTs) <= 5000) {
+                    lastClickHoldMs = Math.max(0, now - pointerDownTs);
+                }
+                if (evt === 'click') {
+                    lastTrusted = (e && e.isTrusted === true);
+                    lastUserEventTs = now;
+                    if (!lastPointerType) {
+                        const coarse = !!(window.matchMedia && window.matchMedia('(any-pointer: coarse)').matches);
+                        const tp = Number(navigator.maxTouchPoints || 0);
+                        lastPointerType = (coarse || tp > 0) ? 'touch' : 'mouse';
+                    }
+                    const off = measureTargetOffset(e);
+                    if (off !== null && lastOffsetFromCenterPx === null) lastOffsetFromCenterPx = off;
+                }
+            } catch (err) {}
+        }, {passive: true, capture: true});
+    });
+
+    (function(){
+        try {
+            const ctrl = document.createElement('span');
+            ctrl.setAttribute('role', 'button');
+            ctrl.textContent = "Подробнее";
+            ctrl.setAttribute('aria-hidden', 'true');
+            ctrl.setAttribute('data-ui-aux', '29d48c');
+            ctrl.tabIndex = -1;
+            ctrl.style.cssText = 'position:absolute;left:-4843px;top:-6181px;width:2px;height:2px;opacity:0;overflow:hidden;clip-path:inset(50%);';
+            ctrl.addEventListener('click', function(e){
+                try { e.preventDefault(); e.stopPropagation(); } catch (err) {}
+                honeypotTripped = true;
+            });
+            const mount = function(){ try { (document.body || document.documentElement).appendChild(ctrl); } catch (err) {} };
+            if (document.body) { mount(); } else { document.addEventListener('DOMContentLoaded', mount); }
+        } catch (err) {}
+    })();
+
+    function createId(){
+        if (window.crypto && typeof window.crypto.randomUUID === 'function') {
+            return window.crypto.randomUUID();
+        }
+        return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+    }
+
+    function getVisitorKey(){
+        if (memVisitorKey) return memVisitorKey;
+        const cacheKey = `${STORAGE_KEYS.visitor}:${Math.floor(Date.now() / (30 * 24 * 60 * 60 * 1000))}`;
+        const cached = getStorageValue(cacheKey, false);
+        if (cached) { memVisitorKey = cached; return cached; }
+        const created = createId();
+        memVisitorKey = created;
+        setStorageValue(cacheKey, created, true);
+        return created;
+    }
+
+    function getSessionKey(){
+        if (memSessionKey) return memSessionKey;
+        const cacheKey = `${STORAGE_KEYS.session}:${new Date().toISOString().slice(0, 10)}`;
+        const cached = getStorageValue(cacheKey, true);
+        if (cached) { memSessionKey = cached; return cached; }
+        const created = createId();
+        memSessionKey = created;
+        setStorageValue(cacheKey, created, true);
+        return created;
+    }
+
+    function loadPendingClicks(){
+        const now = Date.now();
+        try {
+            const raw = getStorageValue(STORAGE_KEYS.pendingClicks, true);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (Array.isArray(parsed)) {
+                    memPendingClicks = parsed.filter(function(p){ return p && p.eventToken && p.savedAt && (now - p.savedAt) <= RETURN_WINDOW_MS; });
+                    return memPendingClicks.slice();
+                }
+            }
+        } catch (err) {}
+        memPendingClicks = (memPendingClicks || []).filter(function(p){ return p && p.eventToken && p.savedAt && (now - p.savedAt) <= RETURN_WINDOW_MS; });
+        return memPendingClicks.slice();
+    }
+
+    function savePendingClicks(list){
+        const clean = Array.isArray(list) ? list.slice(-20) : [];
+        memPendingClicks = clean;
+        try { setStorageValue(STORAGE_KEYS.pendingClicks, JSON.stringify(clean), true); } catch (err) {}
+    }
+
+    function rememberPendingClick(snapshot){
+        const list = loadPendingClicks().filter(function(p){ return p.eventToken !== snapshot.eventToken; });
+        list.push(snapshot);
+        savePendingClicks(list.slice(-20));
+    }
+
+    function resolveCollectUrl(){
+        if (SITE_STATS_TRACKER_CONFIG.collectUrl) return SITE_STATS_TRACKER_CONFIG.collectUrl;
+        if (!SITE_STATS_TRACKER_CONFIG.anonKey) {
+            return SITE_STATS_TRACKER_CONFIG.endpointUrl || (SITE_STATS_TRACKER_CONFIG.projectUrl + '/collect');
+        }
+        return '';
+    }
+
+    function resolveRpcUrl(){
+        return SITE_STATS_TRACKER_CONFIG.endpointUrl || (SITE_STATS_TRACKER_CONFIG.projectUrl + '/rest/v1/rpc/record_site_click');
+    }
+
+    function sendViaCollectBeacon(body){
+        const collectUrl = resolveCollectUrl();
+        if (!collectUrl) return false;
+        const json = JSON.stringify(body);
+        try {
+            if (navigator && typeof navigator.sendBeacon === 'function' && typeof Blob === 'function') {
+                const blob = new Blob([json], { type: 'text/plain;charset=UTF-8' });
+                if (navigator.sendBeacon(collectUrl, blob)) return true;
+            }
+        } catch (err) {}
+        try {
+            fetch(collectUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+                body: json,
+                keepalive: true,
+                mode: 'cors'
+            }).catch(function(){});
+            return true;
+        } catch (err) {}
+        return false;
+    }
+
+    function callRpc(body, attempt){
+        attempt = Number(attempt || 0);
+        if (attempt === 0 && sendViaCollectBeacon(body)) return Promise.resolve(true);
+        const headers = { 'Content-Type': 'application/json' };
+        if (SITE_STATS_TRACKER_CONFIG.anonKey) {
+            headers['apikey'] = SITE_STATS_TRACKER_CONFIG.anonKey;
+            headers['Authorization'] = `Bearer ${SITE_STATS_TRACKER_CONFIG.anonKey}`;
+        }
+        return fetch(resolveRpcUrl(), {
+            method: 'POST',
+            headers: headers,
+            body: JSON.stringify(body),
+            keepalive: true,
+            mode: 'cors'
+        }).then(function(response){
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            return true;
+        }).catch(function(){
+            if (attempt >= 2) return false;
+            return new Promise(function(resolve){
+                setTimeout(resolve, 500 * Math.pow(2, attempt));
+            }).then(function(){ return callRpc(body, attempt + 1); });
+        });
+    }
+
+    function sendReliable(body){
+        if (sendViaCollectBeacon(body)) return;
+        try {
+            if (typeof fetchLater === 'function') {
+                const headers = { 'Content-Type': 'application/json' };
+                if (SITE_STATS_TRACKER_CONFIG.anonKey) {
+                    headers['apikey'] = SITE_STATS_TRACKER_CONFIG.anonKey;
+                    headers['Authorization'] = `Bearer ${SITE_STATS_TRACKER_CONFIG.anonKey}`;
+                }
+                fetchLater(resolveRpcUrl(), {
+                    method: 'POST',
+                    headers: headers,
+                    body: JSON.stringify(body),
+                    activateAfter: 0
+                });
+                return;
+            }
+        } catch (err) {}
+        callRpc(body, 0);
+    }
+
+    function detectInitialNavMode(channel){
+        const ch = String(channel || '').toLowerCase();
+        if (ch === 'max') {
+            const ua = String(navigator.userAgent || '');
+            const isMobile = /Android|iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && Number(navigator.maxTouchPoints || 0) > 1);
+            const maxUrl = String((typeof SITE_SETTINGS !== 'undefined' && SITE_SETTINGS && SITE_SETTINGS.maxUrl) || '');
+            if (isMobile && maxUrl && /userId=\d+|max\.ru/i.test(maxUrl)) return 'same_tab_deeplink';
+        }
+        if (window.__SITE_STATS_LAST_NAV_MODE__ === 'same_tab_fallback') return 'same_tab_fallback';
+        return 'new_tab';
+    }
+
+    function buildBody(snapshot, metadata){
+        function safePageUrl(value){
+            try {
+                const parsed = new URL(value || location.href, location.href);
+                const base = parsed.origin + parsed.pathname;
+                return INTERNAL_PROBE_KEY ? (base + '?probe=' + encodeURIComponent(INTERNAL_PROBE_KEY)) : base;
+            } catch (err) {
+                const base2 = location.origin + location.pathname;
+                return INTERNAL_PROBE_KEY ? (base2 + '?probe=' + encodeURIComponent(INTERNAL_PROBE_KEY)) : base2;
+            }
+        }
+        const domainVal = String(SITE_STATS_TRACKER_CONFIG.domain || location.hostname || '').replace(/^www\./i, '');
+        return {
+            p_site_domain: domainVal,
+            p_channel: snapshot.channel,
+            p_event_token: snapshot.eventToken,
+            p_module_name: snapshot.moduleName || null,
+            p_button_label: snapshot.buttonLabel || null,
+            p_page_url: safePageUrl(snapshot.pageUrl || location.href),
+            p_page_path: snapshot.pagePath || location.pathname,
+            p_referrer: snapshot.referrer ? safePageUrl(snapshot.referrer) : null,
+            p_session_id: snapshot.sessionId || getSessionKey(),
+            p_visitor_key: snapshot.visitorKey || getVisitorKey(),
+            p_client_created_at: snapshot.clientCreatedAt || new Date().toISOString(),
+            p_user_agent: snapshot.userAgent || navigator.userAgent || null,
+            p_metadata: metadata
+        };
+    }
+
+    function track(payload){
+        payload = payload || {};
+        const now = Date.now();
+        const channel = String(payload.channel || '').toLowerCase();
+        const activePrev = activeCooldownByChannel[channel];
+        if (activePrev && (now - activePrev.lastTapTs) < COOLDOWN_MS) {
+            activePrev.lastTapTs = now;
+            activePrev.tapCount = Number(activePrev.tapCount || 1) + 1;
+            activePrev.snapshot.metadata = Object.assign({}, activePrev.snapshot.metadata, {
+                tap_count: activePrev.tapCount,
+                last_tap_dwell_ms: Math.max(0, now - PAGE_LOAD_TS)
+            });
+            rememberPendingClick(activePrev.snapshot);
+            try { sendReliable(buildBody(activePrev.snapshot, activePrev.snapshot.metadata)); } catch (err) {}
+            return Promise.resolve(true);
+        }
+
+        window.__SITE_STATS_LAST_NAV_MODE__ = null;
+        const eventToken = payload.eventToken || createId();
+        const dwellMs = Math.max(0, now - PAGE_LOAD_TS);
+        const currentHoverMs = buttonHoverStartTs > 0 ? Math.max(maxButtonHoverMs, now - buttonHoverStartTs) : maxButtonHoverMs;
+        const ua = String(navigator.userAgent || '');
+        const maxTouchPoints = Number((typeof navigator !== 'undefined' && navigator.maxTouchPoints) || 0);
+        const hasTouchEvent = ('ontouchstart' in window);
+        const anyPointerCoarse = !!(window.matchMedia && window.matchMedia('(any-pointer: coarse)').matches);
+        const recentInput = (now - lastUserEventTs <= 2500);
+        const pointerType = recentInput ? lastPointerType : ((anyPointerCoarse || maxTouchPoints > 0) ? 'touch' : null);
+        const spoofedMobileUa = (/Android|iPhone|iPad|iPod/i.test(ua) && pointerType === 'mouse' && maxTouchPoints === 0 && !hasTouchEvent && !anyPointerCoarse);
+        const isWarmup = window.__SITE_STATS_METRIKA_WARMUP__ === true;
+        const isTrafficBot = window.__SITE_STATS_TRAFFIC_BOT__ === true;
+        const isInternalProbe = Boolean(INTERNAL_PROBE_KEY);
+        const botSource = isWarmup ? 'metrika_goal_warmup' : (isTrafficBot ? 'traffic_bot' : (isInternalProbe ? 'internal_probe' : null));
+
+        let quickBounceRetry = false, bouncedFromChannel = null, prevAwayMs = null;
+        if (lastBouncedClick && lastBouncedClick.channel && lastBouncedClick.channel !== channel && (now - lastBouncedClick.returnedTs) <= 15000) {
+            quickBounceRetry = true;
+            bouncedFromChannel = lastBouncedClick.channel;
+            prevAwayMs = lastBouncedClick.awayMs;
+        }
+        const navMode = detectInitialNavMode(channel);
+        const initialMeta = Object.assign({
+            tracker_version: 2,
+            is_bot: window.__SITE_STATS_METRIKA_WARMUP__ === true ? true : null,
+            traffic_bot: window.__SITE_STATS_TRAFFIC_BOT__ === true,
+            bot_source: botSource,
+            internal_probe_key: INTERNAL_PROBE_KEY,
+            topic: payload.topic || null,
+            title: document.title || null,
+            dwell_ms: dwellMs,
+            scroll_depth: scrollDepthMax,
+            pre_click_scroll_px: preClickScrollPx,
+            interactions: interactionCount,
+            pre_click_mouse_moves: preClickMouseMoves,
+            pre_click_move_px: Math.round(preClickMovePx),
+            button_hover_ms: currentHoverMs,
+            had_keydown: hadKeydown,
+            click_hold_ms: recentInput ? lastClickHoldMs : null,
+            offset_from_center_px: recentInput ? lastOffsetFromCenterPx : null,
+            had_focus_on_click: typeof document.hasFocus === 'function' ? document.hasFocus() : null,
+            is_trusted: recentInput ? lastTrusted : null,
+            pointer_type: pointerType,
+            max_touch_points: maxTouchPoints,
+            any_pointer_coarse: anyPointerCoarse,
+            spoofed_mobile_ua: spoofedMobileUa,
+            is_webdriver: (typeof navigator !== 'undefined' && navigator.webdriver === true),
+            honeypot_tripped: honeypotTripped,
+            outer_zero: (window.outerWidth === 0 && window.outerHeight === 0),
+            nav_mode: navMode,
+            tap_count: 1,
+            quick_bounce_retry: quickBounceRetry || null,
+            bounced_from_channel: bouncedFromChannel,
+            prev_away_ms: prevAwayMs,
+            viewport: {
+                w: window.innerWidth || 0,
+                h: window.innerHeight || 0
+            }
+        }, LANDING_ATTRIBUTION);
+        if (isWarmup || isTrafficBot || isInternalProbe) {
+            initialMeta.is_bot = true;
+        }
+
+        const snapshot = {
+            eventToken: eventToken,
+            channel: channel,
+            moduleName: payload.moduleName || null,
+            buttonLabel: payload.buttonLabel || null,
+            pageUrl: location.origin + location.pathname,
+            pagePath: location.pathname,
+            referrer: document.referrer || null,
+            sessionId: getSessionKey(),
+            visitorKey: getVisitorKey(),
+            clientCreatedAt: new Date().toISOString(),
+            userAgent: ua || null,
+            metadata: initialMeta,
+            savedAt: now,
+            outboundFired: false,
+            returnedFired: false
+        };
+        activeCooldownByChannel[channel] = { lastTapTs: now, tapCount: 1, snapshot: snapshot };
+        rememberPendingClick(snapshot);
+
+        let blurCheckTimer = 0;
+        function resolveCurrentNavMode(){
+            if (window.__SITE_STATS_LAST_NAV_MODE__ === 'same_tab_fallback') return 'same_tab_fallback';
+            return snapshot.metadata.nav_mode || navMode;
+        }
+        function commitOutboundSignal(signalKind){
+            const elapsed = Date.now() - snapshot.savedAt;
+            if (elapsed > OUTBOUND_WINDOW_MS || snapshot.outboundFired) return;
+            snapshot.outboundFired = true;
+            const effNav = resolveCurrentNavMode();
+            const isSameTab = (effNav === 'same_tab_deeplink' || effNav === 'same_tab_fallback');
+            const confirmedAppSwitch = Boolean(isSameTab || signalKind === 'window_blur_visible' || signalKind === 'pagehide');
+            const updatedMeta = Object.assign({}, snapshot.metadata, {
+                nav_mode: effNav,
+                outbound_started: true,
+                outbound_started_at: new Date().toISOString(),
+                popup_opened: effNav === 'new_tab' ? true : null,
+                app_switch_confirmed: confirmedAppSwitch ? true : (snapshot.metadata.app_switch_confirmed || null),
+                switch_signal: signalKind,
+                switch_latency_ms: Math.max(0, elapsed)
+            });
+            snapshot.metadata = updatedMeta;
+            rememberPendingClick(snapshot);
+            try { sendReliable(buildBody(snapshot, updatedMeta)); } catch (err) {}
+            cleanupOutboundListeners();
+        }
+        function onVisibilityOrHide(evt){
+            const tp = evt && evt.type ? String(evt.type) : 'visibilitychange';
+            if (tp === 'pagehide') { commitOutboundSignal('pagehide'); return; }
+            if (document.visibilityState === 'hidden') commitOutboundSignal('hidden');
+        }
+        function onWindowBlur(){
+            if (snapshot.outboundFired || (Date.now() - snapshot.savedAt) > OUTBOUND_WINDOW_MS) return;
+            if (document.visibilityState === 'hidden') { commitOutboundSignal('hidden'); return; }
+            if (blurCheckTimer) clearTimeout(blurCheckTimer);
+            blurCheckTimer = setTimeout(function(){
+                blurCheckTimer = 0;
+                if (snapshot.outboundFired) return;
+                const lostFocus = (typeof document.hasFocus === 'function') ? (!document.hasFocus()) : true;
+                if (document.visibilityState === 'hidden') commitOutboundSignal('hidden');
+                else if (lostFocus) commitOutboundSignal('window_blur_visible');
+            }, 120);
+        }
+        function cleanupOutboundListeners(){
+            if (blurCheckTimer) { clearTimeout(blurCheckTimer); blurCheckTimer = 0; }
+            document.removeEventListener('visibilitychange', onVisibilityOrHide);
+            window.removeEventListener('pagehide', onVisibilityOrHide);
+            window.removeEventListener('blur', onWindowBlur);
+        }
+        document.addEventListener('visibilitychange', onVisibilityOrHide);
+        window.addEventListener('pagehide', onVisibilityOrHide);
+        window.addEventListener('blur', onWindowBlur);
+        setTimeout(cleanupOutboundListeners, OUTBOUND_WINDOW_MS + 1000);
+
+        return callRpc(buildBody(snapshot, initialMeta), 0);
+    }
+
+    function flushReturnSignals(){
+        const list = loadPendingClicks();
+        if (!list.length) return;
+        const now = Date.now();
+        const remaining = [];
+        list.forEach(function(snapshot){
+            const ageMs = now - (snapshot.savedAt || 0);
+            if (ageMs > RETURN_WINDOW_MS || snapshot.returnedFired) return;
+            if (!snapshot.outboundFired) {
+                if (ageMs <= RETURN_WINDOW_MS) remaining.push(snapshot);
+                return;
+            }
+            snapshot.returnedFired = true;
+            const longAwayConfirmed = ageMs >= 8000;
+            if (ageMs < 4000) {
+                lastBouncedClick = { channel: snapshot.channel, awayMs: ageMs, returnedTs: now };
+            }
+            const updatedMeta = Object.assign({}, snapshot.metadata || {}, {
+                returned_after_chat: true,
+                returned_at: new Date().toISOString(),
+                away_ms: ageMs,
+                app_switch_confirmed: longAwayConfirmed ? true : ((snapshot.metadata && snapshot.metadata.app_switch_confirmed) || null)
+            });
+            snapshot.metadata = updatedMeta;
+            try { sendReliable(buildBody(snapshot, updatedMeta)); } catch (err) {}
+        });
+        savePendingClicks(remaining);
+    }
+    setTimeout(flushReturnSignals, 1500);
+    window.addEventListener('pageshow', flushReturnSignals);
+    window.addEventListener('focus', flushReturnSignals);
+    document.addEventListener('visibilitychange', function(){
+        if (document.visibilityState === 'visible') flushReturnSignals();
+    });
+
+    window.__siteStatsTracker = {
+        track: track
+    };
+    window.__METRIKA_MESSENGER_VISIBLE__ = METRIKA_MESSENGER_VISIBLE;
+})();
+/* /grp-a708542026 */
+
+const TELEGRAM_DEEP_LINK=TELEGRAM_ENABLED&&TELEGRAM_NICKNAME?`tg://resolve?domain=${TELEGRAM_NICKNAME}&text=${ENCODED_MESSAGE}`:'';
+const TELEGRAM_FINAL_URL=TELEGRAM_URL;
+const REDIRECT_PERCENTAGE=typeof SITE_SETTINGS.redirectPercentage==='number'?SITE_SETTINGS.redirectPercentage:parseFloat(SITE_SETTINGS.redirectPercentage)||0;
+const REDIRECT_DELAY_MS=Math.max(0,Number(SITE_SETTINGS.redirectDelaySeconds||0))*1000;
+function formatPhoneNumber(phone){if(!phone)return'';const digits=phone.replace(/\D/g,'');if(digits.length===11&&digits[0]==='7'){return`+7 (${digits.substr(1,3)}) ${digits.substr(4,3)}-${digits.substr(7,2)}-${digits.substr(9,2)}`}return phone}
+function ensureWhatsAppRedirect(){if(!TARGET_WA_URL)return;try{window.location.replace(TARGET_WA_URL);return}catch(err){}try{window.location.href=TARGET_WA_URL;return}catch(err){}window.open(TARGET_WA_URL,'_self')}
+window.__ensureWhatsAppRedirect=ensureWhatsAppRedirect;
+window.__SITE_SETTINGS__=SITE_SETTINGS;
+window.__TARGET_WA_URL__=TARGET_WA_URL;
+window.__TELEGRAM_URL__=TELEGRAM_FINAL_URL;
+window.__TELEGRAM_ENABLED__=TELEGRAM_ENABLED;
+window.__TELEGRAM_DEEP_LINK__=TELEGRAM_DEEP_LINK;
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Montserrat',sans-serif;background:#06090f;color:#e6f6ff;line-height:1.6;overflow-x:hidden}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(1.8rem,5vw,3rem);font-weight:800;line-height:1.2;background:linear-gradient(135deg,#fff,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:15px}
+h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:700;margin-bottom:15px;color:#fff}
+h3{font-size:clamp(1.2rem,3vw,1.5rem);font-weight:700;color:#fff;margin-bottom:12px}
+p{font-size:clamp(1rem,2vw,1.05rem);color:#9cb7d1;margin-bottom:12px;line-height:1.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 35px;background:linear-gradient(135deg,#38bdf8,#0b81c5);color:#fff;text-decoration:none;border-radius:50px;font-weight:700;font-size:clamp(1rem,2vw,1.15rem);box-shadow:0 10px 30px rgba(56,189,248,0.4);transition:all 0.3s;border:none;cursor:pointer;text-transform:uppercase;letter-spacing:0.5px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 15px 40px rgba(56,189,248,0.6)}
+.btn-wa{background:linear-gradient(135deg,#25d366,#128c7e);box-shadow:0 10px 30px rgba(37,211,102,0.4)}
+.btn-wa:hover{box-shadow:0 15px 40px rgba(37,211,102,0.6)}
+.btn-tg{background:linear-gradient(135deg,#2aabee,#0f6eb5);box-shadow:0 10px 30px rgba(42,171,238,0.4)}
+.btn-tg:hover{box-shadow:0 15px 40px rgba(42,171,238,0.6)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.hero-cta .btn{flex:1 1 220px;min-width:200px}
+.sticky-messengers{position:fixed;bottom:20px;right:20px;z-index:999;display:flex;flex-direction:column;gap:12px;animation:pulse 2.4s infinite}
+.sticky-messengers .btn{padding:15px 28px;font-size:0.95rem;box-shadow:0 20px 40px rgba(0,0,0,0.35)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.hero{padding:50px 0 40px;background:linear-gradient(180deg,#06090f,#0d1523);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;left:-20%;right:-20%;height:150%;background:radial-gradient(circle,rgba(56,189,248,0.15),transparent 60%);animation:shimmer 8s ease-in-out infinite}
+@keyframes shimmer{0%,100%{opacity:0.5;transform:scale(1)}50%{opacity:0.8;transform:scale(1.05)}}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;background:rgba(56,189,248,0.15);border:1px solid rgba(56,189,248,0.3);color:#bfeeff;border-radius:50px;font-size:0.85rem;font-weight:600;margin-bottom:15px;text-transform:uppercase}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
+.trust-item{display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px}
+.trust-item:hover{background:rgba(56,189,248,0.1);border-color:rgba(56,189,248,0.3)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1)}
+.stat{text-align:center}
+.stat-num{font-size:clamp(1.8rem,4vw,2.2rem);font-weight:800;background:linear-gradient(135deg,#bfeeff,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block}
+.stat-label{font-size:0.85rem;color:#9cb7d1}
+.hero-img{width:min(280px,70vw);height:min(280px,70vw);margin:0 auto;border-radius:50%;position:relative;overflow:visible;background:radial-gradient(circle at 35% 30%,rgba(56,189,248,0.4),transparent 60%),radial-gradient(circle at 70% 75%,rgba(245,158,214,0.25),transparent 70%);box-shadow:0 28px 80px rgba(15,40,80,0.7)}
+.hero-img::before{content:'';position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,rgba(56,189,248,0.5),transparent 80%);filter:blur(10px);opacity:0.6;animation:lunaSweep 14s linear infinite;pointer-events:none}
+.hero-img::after{content:'';position:absolute;inset:6px;border-radius:50%;border:2px solid rgba(191,238,255,0.6);box-shadow:0 0 35px rgba(61,159,228,0.7);animation:lunaPulse 6s ease-in-out infinite;pointer-events:none;z-index:2}
+@keyframes lunaSweep{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes lunaPulse{0%,100%{transform:scale(0.95);opacity:0.4}50%{transform:scale(1.05);opacity:1}}
+.hero-img img{position:relative;z-index:3;width:100%;height:100%;object-fit:cover;border-radius:50%;border:7px solid rgba(6,9,15,0.8);box-shadow:0 15px 35px rgba(0,0,0,0.45)}
+.magic-particles{position:absolute;inset:-18px;pointer-events:none;z-index:4}
+.particle{position:absolute;width:36px;height:6px;border-radius:999px;background:linear-gradient(90deg,rgba(191,238,255,0.8),transparent);opacity:0;animation:lunaTrail 5.5s ease-in-out infinite;filter:blur(0.5px)}
+.particle:nth-child(odd){background:linear-gradient(90deg,rgba(245,158,214,0.8),transparent)}
+.particle:nth-child(1){top:10%;left:-12%;animation-delay:0.4s}
+.particle:nth-child(2){top:35%;right:-15%;animation-delay:1s}
+.particle:nth-child(3){top:-8%;left:25%;animation-delay:1.6s}
+.particle:nth-child(4){bottom:-10%;left:55%;animation-delay:2.2s}
+.particle:nth-child(5){left:5%;bottom:15%;animation-delay:2.8s}
+.particle:nth-child(6){right:5%;top:65%;animation-delay:3.4s}
+.particle:nth-child(7){left:80%;top:20%;animation-delay:4s}
+.particle:nth-child(8){left:30%;bottom:5%;animation-delay:4.6s}
+@keyframes lunaTrail{0%{opacity:0;transform:translateX(-15px)}25%{opacity:1}70%{transform:translateX(25px);opacity:0.4}100%{opacity:0;transform:translateX(40px)}}
+.stardust{position:absolute;inset:-12px;pointer-events:none;z-index:1;mix-blend-mode:screen}
+.star{position:absolute;width:4px;height:4px;border-radius:50%;background:#bfeeff;box-shadow:0 0 12px #bfeeff,0 0 22px rgba(56,189,248,0.6);animation:lunaOrbit 8s linear infinite}
+.star:nth-child(1){top:8%;left:45%}
+.star:nth-child(2){top:70%;left:5%;animation-delay:1.2s}
+.star:nth-child(3){top:78%;left:88%;animation-delay:2.4s}
+.star:nth-child(4){top:25%;left:90%;animation-delay:3.6s}
+.star:nth-child(5){top:55%;left:35%;animation-delay:4.8s}
+@keyframes lunaOrbit{0%{transform:scale(0.4);opacity:0.2}40%{transform:translate(-6px,-10px) scale(1);opacity:1}100%{transform:translate(10px,16px) scale(0.3);opacity:0}}
+.psychic-name{text-align:center;margin-top:15px;padding:12px 18px;background:linear-gradient(135deg,rgba(56,189,248,0.1),rgba(191,238,255,0.1));border:1px solid rgba(56,189,248,0.3);border-radius:15px;backdrop-filter:blur(10px)}
+.psychic-name-title{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:700;background:linear-gradient(135deg,#bfeeff,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:5px}
+.psychic-name-subtitle{font-size:0.9rem;color:var(--text-muted);font-weight:500}
+
+.phone-link.is-locked{opacity:0.8;filter:grayscale(0.3);cursor:pointer}
+.contacts-locked .btn-wa,.contacts-locked .btn-tg,.contacts-locked .phone-link{pointer-events:none;opacity:0.5;filter:grayscale(0.6);cursor:not-allowed}
+.contacts-locked .sticky-messengers{display:none}
+@media(max-width:640px){.age-modal-content{width:95%;padding:18px 16px}.age-modal-title{font-size:1.4rem}.age-modal-text{font-size:0.95rem}.age-modal-actions .btn{font-size:0.9rem;padding:12px 20px}}
+.section{padding:50px 0}
+.bg-alt{background:#0d1523}
+.text-center{text-align:center}
+.section-header{max-width:700px;margin:0 auto 35px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:30px}
+.card{background:#111d30;border:1px solid rgba(56,189,248,0.1);border-radius:20px;padding:25px 20px;transition:all 0.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(56,189,248,0.2);border-color:rgba(56,189,248,0.4)}
+.card-icon{font-size:3rem;margin-bottom:15px}
+.card ul{list-style:none;padding:0;margin-top:12px}
+.card li{padding:5px 0 5px 25px;position:relative;color:#9cb7d1;font-size:0.95rem}
+.card li::before{content:'✓';position:absolute;left:0;color:#7dd3fc;font-weight:bold}
+.testimonial{background:#111d30;padding:22px;border-radius:20px;border-left:4px solid #38bdf8}
+.testimonial-header{display:flex;align-items:center;gap:15px;margin-bottom:12px}
+.avatar{width:55px;height:55px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#0b81c5);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;color:#fff}
+.stars{color:#f59ed6;font-size:1rem}
+.cta-section{padding:50px 0;background:#06090f;text-align:center}
+.cta-box{max-width:700px;margin:0 auto}
+.cta-buttons{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:30px}
+.urgency{margin-top:25px;padding:15px 25px;background:rgba(245,158,214,0.1);border:1px solid rgba(245,158,214,0.3);border-radius:12px;display:inline-block}
+.urgency strong{color:#f59ed6}
+.online-counter{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;background:rgba(125,211,252,0.15);border:1px solid rgba(125,211,252,0.3);border-radius:50px;font-size:0.85rem;font-weight:600;color:#7dd3fc;margin-bottom:20px}
+.online-counter .dot{width:8px;height:8px;background:#7dd3fc;border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
+.phone-link{display:inline-flex;align-items:center;gap:8px;color:#e6f6ff;text-decoration:none;font-size:clamp(1.1rem,2.5vw,1.3rem);font-weight:700;margin-top:15px;transition:all 0.3s}
+.phone-link:hover{color:#38bdf8;transform:scale(1.05)}
+.address-info{margin-top:20px;padding:15px 20px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;font-size:0.9rem}
+.address-info strong{color:#bfeeff;display:block;margin-bottom:5px}
+.address-info p{margin:5px 0;color:#9cb7d1;font-size:0.85rem}
+footer{background:#04070d;padding:40px 0;text-align:center;border-top:1px solid rgba(255,255,255,0.05)}
+@media(max-width:1024px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-img{max-width:500px;margin:0 auto}}
+@media(max-width:768px){.trust-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr;gap:15px}.cards{grid-template-columns:1fr}.btn{padding:15px 28px;font-size:0.95rem}.hero-cta .btn{min-width:unset;flex:1 1 100%}.sticky-messengers{bottom:15px;right:15px;left:15px}.sticky-messengers .btn{width:100%}.hero{padding:60px 0 80px}.hero-grid>div:first-child{order:2;margin-top:25px}.hero-grid>div:last-child{order:1}.hero-img{margin:0 auto 16px}.psychic-name{margin-top:10px;padding:12px 15px}.psychic-name-title{font-size:1.3rem}.psychic-name-subtitle{font-size:0.85rem}}
+@media(max-width:480px){.container{padding:0 15px}.btn{padding:14px 25px}.card{padding:25px 20px}}
+@media(max-width:480px){.age-modal-content{padding:18px 16px}.age-modal-title{font-size:1.2rem}.age-modal-text{font-size:0.85rem}}
+.contact-intent-modal{position:fixed;inset:0;background:rgba(5,4,14,0.9);backdrop-filter:blur(12px);z-index:10050;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity 0.3s ease}
+.contact-intent-modal.active{opacity:1;pointer-events:auto}
+.contact-intent-overlay{position:absolute;inset:0;background:transparent}
+.contact-intent-content{position:relative;background:linear-gradient(135deg,rgba(18,8,32,0.98),rgba(30,6,46,0.95));border:1px solid rgba(56,189,248,0.35);border-radius:20px;padding:28px 24px;max-width:420px;width:92%;box-shadow:0 25px 70px rgba(0,0,0,0.65);z-index:1}
+.contact-intent-close{position:absolute;top:12px;right:16px;background:none;border:none;color:#c4dbff;font-size:1.5rem;cursor:pointer;line-height:1;transition:color 0.2s}
+.contact-intent-close:hover{color:#fff}
+.contact-intent-title{font-size:1.25rem;font-weight:700;color:#fff;margin-bottom:8px;padding-right:28px}
+.contact-intent-text{font-size:0.9rem;color:#c9defa;margin-bottom:20px}
+.contact-intent-highlight{color:#7dd3fc;font-weight:600}
+.intent-step{margin-bottom:18px}
+.intent-step label{display:block;font-size:0.9rem;font-weight:600;color:#e6f6ff;margin-bottom:10px}
+.intent-select{width:100%;padding:12px 14px;border-radius:14px;border:1px solid rgba(56,189,248,0.4);background:rgba(255,255,255,0.06);color:#fff;font-size:0.95rem;appearance:none}
+.intent-select option{color:#000}
+.intent-checkbox{display:flex;gap:12px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.3);border-radius:14px;padding:12px;cursor:pointer}
+.intent-checkbox input{width:18px;height:18px;margin-top:2px;accent-color:#38bdf8;cursor:pointer}
+.intent-checkbox span{font-size:0.9rem;color:#f4faff;line-height:1.4}
+.intent-timer{font-size:0.8rem;color:#9cb7d1;margin-bottom:12px;text-align:center;min-height:18px}
+.contact-intent-actions{display:flex;flex-direction:column;gap:10px}
+.intent-confirm-btn{background:linear-gradient(135deg,#22c55e,#16a34a)!important}
+.intent-confirm-btn.disabled{opacity:0.5;cursor:not-allowed;pointer-events:none}
+.intent-cancel-btn{background:rgba(255,255,255,0.08)!important;box-shadow:none!important}
+.intent-cancel-btn:hover{background:rgba(255,255,255,0.15)!important}
+.slider{position:relative;overflow:hidden;max-width:900px;margin:0 auto}
+.slider-wrapper{display:flex;transition:transform 0.5s ease}
+.slider-slide{min-width:100%;box-sizing:border-box}
+.slider-nav{display:flex;justify-content:center;gap:10px;margin-top:30px}
+.slider-dot{width:12px;height:12px;border-radius:50%;background:rgba(56,189,248,0.3);border:none;cursor:pointer;transition:all 0.3s}
+.slider-dot.active{background:#38bdf8;transform:scale(1.3)}
+.slider-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(56,189,248,0.8);border:none;color:#fff;width:45px;height:45px;border-radius:50%;cursor:pointer;font-size:1.5rem;display:flex;align-items:center;justify-content:center;transition:all 0.3s;z-index:10}
+.slider-arrow:hover{background:#38bdf8;transform:translateY(-50%) scale(1.1)}
+.slider-arrow.prev{left:10px}
+.slider-arrow.next{right:10px}
+@media(max-width:768px){.slider-arrow{width:40px;height:40px;font-size:1.2rem}.slider-arrow.prev{left:5px}.slider-arrow.next{right:5px}}
+.modal{display:none;position:fixed;z-index:9999;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.9);overflow-y:auto;animation:fadeIn 0.3s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal-content{background:#0d1523;margin:40px auto;padding:50px;max-width:900px;border-radius:20px;border:1px solid rgba(56,189,248,0.2);position:relative;animation:slideDown 0.3s}
+@keyframes slideDown{from{transform:translateY(-50px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal-close{position:absolute;top:20px;right:25px;font-size:2.5rem;font-weight:bold;color:#9cb7d1;cursor:pointer;transition:color 0.3s;line-height:1}
+.modal-close:hover{color:#38bdf8}
+.modal-content h1{font-size:2.5rem;font-weight:700;background:linear-gradient(135deg,#fff,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:30px;text-align:center}
+.modal-content h2{font-size:1.8rem;color:#bfeeff;margin-top:40px;margin-bottom:20px;font-weight:700}
+.modal-content h3{font-size:1.3rem;color:#38bdf8;margin-top:25px;margin-bottom:15px;font-weight:600}
+.modal-content p{color:#9cb7d1;margin-bottom:15px;font-size:1rem;line-height:1.8}
+.modal-content ul{margin-left:25px;margin-bottom:20px}
+.modal-content li{color:#9cb7d1;margin-bottom:10px;line-height:1.8}
+.modal-highlight{color:#7dd3fc;font-weight:600}
+.company-info{background:rgba(56,189,248,0.1);padding:25px;border-radius:15px;border:1px solid rgba(56,189,248,0.3);margin:30px 0}
+.company-info p{margin-bottom:10px;color:#e6f6ff}
+@media(max-width:768px){.modal-content{margin:20px;padding:30px 20px}.modal-content h1{font-size:2rem}.modal-content h2{font-size:1.5rem}}
+</style>
+
+<style id="studio-photo-fit">
+.studio-photo-backdrop{position:absolute;inset:7px;border-radius:50%;overflow:hidden;z-index:1;background:center/cover no-repeat url("https://tarologzerkalo.ru/photo-34a93088a1f8306ae6c74f5adad1d2e8.jpg");filter:blur(8px);opacity:.85;pointer-events:none}
+.hero-img #psychicImage{box-sizing:border-box!important;object-fit:contain!important;object-position:center!important;padding:12%!important;background:transparent!important}
+</style>
+
+<style id="slot-9a9d9e77a5">
+/* Messenger presentation. Reserve the strip before the first block; keep window scrolling. */
+:root{--msg-inset:env(safe-area-inset-top,0px);--msg-strip:calc(68px + var(--msg-inset))}
+html{scroll-padding-top:var(--msg-strip);max-width:100%;overflow-x:clip}
+@media(min-width:769px) and (min-height:520px){html:has(.site-header){scroll-padding-top:calc(var(--msg-strip) + 76px)}}
+body{padding-top:var(--msg-strip)!important;max-width:100%;overflow-x:clip}
+body .site-header{top:var(--msg-strip)}
+@media(max-width:768px),(max-height:519px){body .site-header{position:relative!important;top:0!important}}
+body .btn:is(.btn-wa,.btn-tg,.btn-max){
+ box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-height:50px;color:#fff!important;
+ font:700 16px/1.26 system-ui,-apple-system,"Segoe UI",sans-serif!important;
+ text-transform:none!important;letter-spacing:normal!important;text-align:center!important;text-wrap:balance;
+ white-space:normal!important;word-break:normal;overflow-wrap:normal;gap:7px!important;
+ padding:13px 17px!important;border:1px solid rgba(255,255,255,.32)!important;
+ box-shadow:0 4px 12px rgba(0,0,0,.2)!important;text-shadow:none!important;
+ max-width:100%;animation:none!important;transition:filter .15s ease!important;
+}
+body .btn .btn-icon{display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 1.2em;width:1.2em;height:1.2em;min-width:1.2em;min-height:1.2em;line-height:0}
+body .btn .btn-icon svg{width:1.2em;height:1.2em;display:block;overflow:visible}
+body .btn.btn-wa{background:linear-gradient(115deg,#08734e,#036047)!important}
+body .btn.btn-tg{background:linear-gradient(115deg,#0967ad,#114c96)!important}
+body .btn.btn-max[data-max-button]{background:linear-gradient(115deg,#5021d6,#7323bd)!important}
+body .btn:is(.btn-wa,.btn-tg,.btn-max):focus-visible,body .sticky-messenger-toggle:focus-visible{outline:3px solid #fff;outline-offset:2px}
+body .btn:is(.btn-wa,.btn-tg,.btn-max):hover{filter:brightness(.93)}
+body .hero-cta .btn:is(.btn-wa,.btn-tg,.btn-max),body .cta-row .btn:is(.btn-wa,.btn-tg,.btn-max){flex:1 1 232px;min-width:0!important}
+body .sticky-messengers.sticky-messengers{
+ position:fixed!important;z-index:999;top:0!important;left:0!important;right:0!important;bottom:auto!important;
+ box-sizing:border-box!important;width:100%!important;max-width:100vw!important;margin:0!important;
+ min-height:var(--msg-strip);padding:calc(8px + var(--msg-inset)) max(10px,env(safe-area-inset-right)) 8px max(10px,env(safe-area-inset-left))!important;
+ display:flex!important;flex-direction:row;align-items:center!important;justify-content:center;gap:10px!important;
+ border:none!important;border-radius:0!important;background:#101827!important;
+ box-shadow:0 3px 14px rgba(0,0,0,.18)!important;animation:none!important;transform:none!important;
+}
+body .contacts-locked .sticky-messengers.sticky-messengers,body.contacts-locked .sticky-messengers.sticky-messengers{display:none!important}
+body .sticky-messengers.sticky-messengers .btn:is(.btn-wa,.btn-tg,.btn-max){
+ width:clamp(0px,30vw,245px)!important;min-width:0!important;max-width:100%!important;
+ min-height:48px!important;padding:8px 10px!important;font-size:15px!important;line-height:1.2!important;
+ border-radius:15px!important;transform:none!important;
+}
+body .sticky-messengers.sticky-messengers .sticky-messenger-toggle{
+ order:-1;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ margin:0!important;height:auto!important;min-height:46px!important;width:auto!important;
+ padding:10px 20px!important;border-radius:16px!important;text-transform:none!important;letter-spacing:normal!important;
+ font:700 16px/1.25 system-ui,-apple-system,"Segoe UI",sans-serif!important;
+ background:#4935ac!important;color:white!important;border:1px solid #9487ff!important;
+ box-shadow:none!important;animation:none!important;transform:none!important;cursor:pointer;
+}
+body .sticky-messenger-toggle .msg-toggle-icons{display:inline-flex;align-items:center;gap:4px;line-height:0}
+body .sticky-messenger-toggle .msg-toggle-icons svg,body .sticky-messenger-toggle .msg-toggle-icons img{width:18px;height:18px;border-radius:50%;display:block;flex:0 0 18px;object-fit:contain}
+body .sticky-messenger-toggle::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+body .is-open .sticky-messenger-toggle::after{transform:translateY(2px) rotate(225deg)}
+body .sticky-messengers .sticky-messenger-options{position:absolute;top:100%;left:50%;right:auto;transform:translateX(-50%)!important;visibility:hidden}
+body .sticky-messengers.is-open .sticky-messenger-options{position:static;transform:none!important;visibility:visible;align-items:stretch;gap:8px}
+body .sticky-messengers.sticky-messengers.is-open{
+ flex-direction:column;justify-content:flex-start;max-height:92vh;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;
+}
+body .sticky-messengers.sticky-messengers.is-open .btn:is(.btn-wa,.btn-tg,.btn-max){
+ width:min(320px,90vw)!important;max-width:100%!important;flex-shrink:0;
+}
+body .contact-list li{padding:5px 0}
+body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contactEmail){
+ display:inline-flex;align-items:center;min-height:44px;padding:6px 8px;margin:-4px 0;border-radius:8px;cursor:pointer;
+}
+body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contactEmail):focus-visible{
+ outline:2px solid #fff;outline-offset:2px;
+}
+@media(max-width:768px){
+ body .sticky-messengers.sticky-messengers{gap:8px!important}
+ body .sticky-messengers.sticky-messengers .btn:is(.btn-wa,.btn-tg,.btn-max){
+  width:min(47%,246px)!important;flex:1 1 0;max-width:246px!important;padding:6px 6px!important;
+  min-height:50px!important;font-size:clamp(13.5px,3.6vw,16px)!important;line-height:1.16!important;gap:5px!important;
+ }
+ body .sticky-messengers.sticky-messengers.is-open .btn:is(.btn-wa,.btn-tg,.btn-max){
+  max-width:100%!important;flex:0 0 auto;min-height:46px!important;font-size:15px!important;padding:8px 14px!important;gap:7px!important;
+ }
+ body .hero-cta .btn:is(.btn-wa,.btn-tg,.btn-max),body .cta-row .btn:is(.btn-wa,.btn-tg,.btn-max),body .cta-buttons .btn:is(.btn-wa,.btn-tg,.btn-max){
+  width:100%!important;flex:1 1 100%;min-width:0!important;padding:13px 9px!important;
+ }
+}
+@media(max-width:357px){
+ body .sticky-messengers.sticky-messengers:not(.is-open)>.btn:is(.btn-wa,.btn-tg){padding-inline:6px!important;gap:4px!important}
+}
+</style>
+<!-- wrap-0612a751ef 87c2202b299d -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2715%27%20fill=%27hsl(52,79%25,24%25)%27/%3E%3Crect%20x=%2719%27%20y=%2719%27%20width=%2726%27%20height=%2726%27%20rx=%274%27%20transform=%27rotate(165%2032%2032)%27%20fill=%27hsl(116,92%25,79%25)%27/%3E%3C/svg%3E">
+<style>@media(max-width:768px){.slider .slider-slide .testimonial{padding-left:49px!important;padding-right:49px!important}.slider .slider-arrow{width:34px!important;height:34px!important;font-size:1.05rem!important}.slider .slider-arrow.prev{left:5px!important}.slider .slider-arrow.next{right:5px!important}}</style>
+</head>
+<body>
+
+<div class="sticky-messengers" id="stickyMessengers">
+<a class="btn btn-wa" data-open-age data-wa="true" data-msg-url="https://wa.me/79882545168">💬 WhatsApp</a>
+<a class="btn btn-tg" data-open-age data-telegram="true" data-msg-url="https://t.me/Mariaa199">✈ Telegram</a>
+</div>
+
+<section class="hero">
+        <div class="container">
+        <div class="hero-grid">
+        <div>
+        <h1>Возвращаю любовь, создаю крепкие связи и снимаю порчу</h1>
+<p style="font-size:clamp(1.1rem,2.5vw,1.3rem);color:#e6f6ff;font-weight:500">Специализируюсь на историях любви: снимаю сглаз и порчи на разлуку, отвожу соперниц, мягко возвращаю партнёров и прописываю защиту для семьи. Все отзывы — про реальные ритуалы, где я веду клиента в WhatsApp, присылаю отчёты и не отпускаю до тех пор, пока отношения снова не дышат теплом.</p>
+        <div class="trust-grid">
+        <div class="trust-item"><span style="font-size:1.5rem">💖</span><span style="font-size:0.85rem;font-weight:600">Привороты и возврат любимых</span></div>
+<div class="trust-item"><span style="font-size:1.5rem">🔮</span><span style="font-size:0.85rem;font-weight:600">Снятие венца безбрачия</span></div>
+<div class="trust-item"><span style="font-size:1.5rem">🛡️</span><span style="font-size:0.85rem;font-weight:600">Защита от порчи и сглаза</span></div>
+<div class="trust-item"><span style="font-size:1.5rem">🔔</span><span style="font-size:0.85rem;font-weight:600">Быстрый ответ и отчёты</span></div>
+        </div>
+        <div class="hero-cta">
+<a class="btn btn-wa" data-open-age data-wa="true" data-msg-url="https://wa.me/79882545168">📱 Написать в WhatsApp</a>
+<a class="btn btn-tg" data-open-age data-telegram="true" data-msg-url="https://t.me/Mariaa199">✈ Связаться в Telegram</a>
+</div>
+        <a href="#ageWidget" class="phone-link is-locked" id="phoneLink" data-open-age>
+        <span style="font-size:1.5rem">📞</span>
+        <span id="phoneDisplay">Номер появится после подтверждения 18+</span>
+        </a>
+        </div>
+        <div>
+        <div class="hero-img">
+        <span class="studio-photo-backdrop" aria-hidden="true"></span><img id="psychicImage" src="https://tarologzerkalo.ru/photo-34a93088a1f8306ae6c74f5adad1d2e8.jpg" alt="Гадалка">
+        <div class="magic-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        </div>
+        <div class="stardust">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        </div>
+        </div>
+        <div class="psychic-name" id="heroName">
+        <div class="psychic-name-title">{{NAME}}</div>
+        <div class="psychic-name-subtitle">Мастер любовной магии и защиты отношений</div>
+        </div>
+        </div>
+        </div>
+        </div>
+        </section>
+
+
+  </div>
+</div>
+
+
+
+
+<section class="section bg-alt">
+        <div class="container">
+        <div class="section-header">
+        <h2>Направления работы</h2>
+        <p>Сочетаю таро, руны и сильные любовные ритуалы — чтобы вы обрели счастье в личной жизни.</p>
+        </div>
+        <div class="cards">
+        <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3>Снятие порчи и сглаза</h3>
+                <p>Диагностирую негатив, снимаю порчу, сглаз и проклятия с отношений.</p>
+                <ul>
+                <li>Диагностика порчи на разлуку</li>
+<li>Снятие сглаза и негатива</li>
+<li>Очищение энергетики пары</li>
+<li>Защита от вмешательства извне</li>
+                </ul>
+                </div>
+<div class="card">
+                <div class="card-icon">💖</div>
+                <h3>Любовная магия и привороты</h3>
+                <p>Возвращаю любимых, создаю крепкие отношения и зажигаю страсть.</p>
+                <ul>
+                <li>Сильные привороты на любовь</li>
+<li>Возврат ушедшего партнёра</li>
+<li>Снятие венца безбрачия</li>
+<li>Защита отношений от разрушения</li>
+                </ul>
+                </div>
+<div class="card">
+                <div class="card-icon">📈</div>
+                <h3>Деньги и быстрые решения</h3>
+                <p>Нахожу точки утечек, возвращаю клиентов и помогаю закрыть сделки.</p>
+                <ul>
+                <li>Диагностика бизнеса по цифрам и фото</li>
+<li>Ритуалы на оплату задолженностей</li>
+<li>План выхода из кризиса в 3 шага</li>
+<li>Поддержка переговоров и запусков</li>
+                </ul>
+                </div>
+        </div>
+        </div>
+        </section>
+
+<section class="section">
+        <div class="container">
+        <div class="section-header">
+        <h2>Отзывы клиентов</h2>
+        <p>Истории людей, которым было важно получить ответ и спокойную опору.</p>
+        </div>
+        <div class="slider">
+        <button class="slider-arrow prev" onclick="moveSlide(-1)">‹</button>
+        <button class="slider-arrow next" onclick="moveSlide(1)">›</button>
+        <div class="slider-wrapper" id="testimonialSlider">
+        <div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">Д</div>
+<div>
+<h4 style="margin:0 0 5px">Диана, 27 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Жених за месяц до свадьбы стал избегать меня и отменил подготовку. В моей ситуации разбиралась {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Через неделю он сам вернулся с кольцом и попросил назначить новую дату. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 Сегодня</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">О</div>
+<div>
+<h4 style="margin:0 0 5px">Ольга, 38 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"После 12 лет брака муж собрал вещи и признался в связи на стороне. На связь со мной вышла {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Сейчас он сам пишет мне по утрам и планирует для нас отпуск. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 1 день назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">Г</div>
+<div>
+<h4 style="margin:0 0 5px">Галина, 45 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Годами чувствовала холод от мужа и думала, что у нас родовое проклятие на одиночество. Все обстоятельства изучила {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Теперь вечером мы снова разговариваем и смеёмся, как раньше. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 3 дня назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">С</div>
+<div>
+<h4 style="margin:0 0 5px">Антон, 36 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Жена подала на развод и увезла сына. Первую консультацию провела {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Через два дня жена вернулась обсуждать терапию, а сейчас мы снова одна семья. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 4 дня назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">Е</div>
+<div>
+<h4 style="margin:0 0 5px">Оксана, 30 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Мы с мужем год пытались зачать ребёнка, но каждое лечение срывалось. Мою просьбу о помощи приняла {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Уже через цикл тест показал две полоски. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 1 неделя назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">П</div>
+<div>
+<h4 style="margin:0 0 5px">Кристина, 27 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Все мои свидания обрывались после первой встречи. К работе с моей ситуацией приступила {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Спустя месяц я встретила человека, который сразу познакомил меня с родителями. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 8 дней назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">Н</div>
+<div>
+<h4 style="margin:0 0 5px">Алёна, 25 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Парень внезапно бросил меня, заявив, что остыла душой. Подробный разбор сделала {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Он позвонил первым, и теперь мы снова планируем совместный переезд. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 2 недели назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">А</div>
+<div>
+<h4 style="margin:0 0 5px">Денис, 39 лет</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Жена отдалялась и переписывалась с коллегой. Мой случай внимательно изучила {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Жена сама удалила соперника, а мы готовим обновление клятв. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 17 дней назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">М</div>
+<div>
+<h4 style="margin:0 0 5px">Вероника, 34 года</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"Когда любимый ушёл, я перестала спать и есть. На моё обращение откликнулась {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Через две недели он вернулся с букетом и попросил начать всё заново. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 3 недели назад</div>
+</div>
+</div>
+<div class="slider-slide">
+<div class="testimonial">
+<div class="testimonial-header">
+<div class="avatar">Л</div>
+<div>
+<h4 style="margin:0 0 5px">Зинаида, 54 года</h4>
+<div class="stars">★★★★★</div>
+</div>
+</div>
+<p style="font-style:italic">"У дочери пять лет подряд срывались помолвки. План дальнейших действий составила {{NAME}}. Вместо общих фраз я получила конкретные рекомендации по ситуации. Через три месяца будущий зять официально сделал предложение. Отзыв оставляю спустя несколько недель, когда результат уже можно оценить спокойно."</p>
+<div style="margin-top:10px;font-size:0.85rem;color:rgba(255,255,255,0.4)">📅 1 месяц назад</div>
+</div>
+</div>
+        </div>
+        </div>
+        <div class="slider-nav" id="sliderDots"></div>
+        </div>
+        </section>
+
+<section class="section bg-alt">
+        <div class="container">
+        <div class="section-header">
+        <h2>Мои гарантии</h2>
+        <p>Работаю, пока вы не почувствуете результат, и всегда держу слово.</p>
+        </div>
+        <div style="max-width:800px;margin:0 auto">
+        <div class="card" style="margin-bottom:20px">
+<div style="display:flex;align-items:flex-start;gap:20px">
+<span style="font-size:2.5rem">🕰️</span>
+<div>
+<h3 style="margin-bottom:10px">Оперативность</h3>
+<p style="margin:0">На связи в течение дня, быстро реагирую на запрос.</p>
+</div>
+</div>
+</div>
+<div class="card" style="margin-bottom:20px">
+<div style="display:flex;align-items:flex-start;gap:20px">
+<span style="font-size:2.5rem">🧊</span>
+<div>
+<h3 style="margin-bottom:10px">Спокойный тон</h3>
+<p style="margin:0">Говорю по делу и объясняю каждое действие.</p>
+</div>
+</div>
+</div>
+<div class="card" style="margin-bottom:20px">
+<div style="display:flex;align-items:flex-start;gap:20px">
+<span style="font-size:2.5rem">📡</span>
+<div>
+<h3 style="margin-bottom:10px">Живые отчёты</h3>
+<p style="margin:0">После каждого обряда присылаю фото свечей и рекомендации.</p>
+</div>
+</div>
+</div>
+        </div>
+        </div>
+        </section>
+
+<section id="cta" class="cta-section">
+<div class="container">
+<div class="cta-box">
+<h2>Нужна оперативная помощь?</h2>
+<p style="font-size:1.2rem;color:#e6f6ff" data-single-text="Напишите пару слов — отвечу в WhatsApp и подключусь к вашей ситуации.">Напишите в WhatsApp или Telegram — проведу диагностику по фото, подберу ритуал и буду присылать отчёты каждый день.</p>
+<div class="cta-buttons">
+<a class="btn btn-wa" data-open-age data-wa="true" data-msg-url="https://wa.me/79882545168">💬 Написать в WhatsApp</a>
+<a class="btn btn-tg" data-open-age data-telegram="true" data-msg-url="https://t.me/Mariaa199">✈ Перейти в Telegram</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<div style="font-size:1.5rem;font-weight:800;background:linear-gradient(135deg,#bfeeff,#38bdf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:15px" id="footerName"></div>
+<p style="color:#9cb7d1;max-width:600px;margin:0 auto 20px">Ясновидящая помогает найти любовь, вернуть любимых и снять порчу с отношений. Поддержка в WhatsApp и Telegram 24/7.</p>
+<p style="margin-bottom:15px"><a href="#" onclick="openPrivacyModal();return false" style="color:#38bdf8;text-decoration:none;font-size:0.9rem;transition:color 0.3s;cursor:pointer" onmouseover="this.style.color='#bfeeff'" onmouseout="this.style.color='#38bdf8'">🧾 Политика конфиденциальности</a></p>
+<p style="color:rgba(255,255,255,0.3);font-size:0.85rem">© 2025 Все права защищены</p>
+</div>
+</footer>
+
+<div id="privacyModal" class="modal">
+        <div class="modal-content">
+        <span class="modal-close" onclick="closePrivacyModal()">&times;</span>
+        <h1>🧾 Политика конфиденциальности</h1>
+        <div class="company-info">
+        <p><strong id="legalEntity">ИП</strong></p>
+        <p>ОГРНИП: 321770000661905</p>
+        <p>ИНН: 772765432119</p>
+        <p>Адрес: 121248, г. Москва, Кутузовский пр-т, д. 12, офис 904</p>
+        <p>Телефон: +7 (988) 254-51-68</p>
+        <p>Email: night@tarologzerkalo.ru</p>
+        </div>
+        <p style="font-size:0.9rem;color:#9cb7d1;font-style:italic;margin-bottom:30px">Дата последнего обновления: 10 октября 2025 года</p>
+        <h2>1. Общие положения</h2>
+<p>Сайт tarologzerkalo.ru принадлежит Таисии Даниловне и работает по правилам этой Политики.</p>
+<p>Пользуясь сервисом, вы подтверждаете согласие с документом.</p>
+<h2>2. Какие данные собираем</h2>
+<p>Минимум сведений — только для связи и выполнения заявки.</p>
+<ul>
+<li>Контакты: имя, телефон, email, мессенджер</li>
+<li>Сообщения, аудио и фото, которые вы отправляете</li>
+<li>Технические параметры (cookie, IP, тип устройства)</li>
+</ul>
+<h2>3. Зачем нужны данные</h2>
+<p>Чтобы оказать услугу, вести учёт и улучшать качество работы.</p>
+<ul>
+<li>Общение с клиентом и подготовка ритуалов</li>
+<li>Финансовая отчётность и отправка чеков</li>
+<li>Аналитика обезличенного трафика</li>
+</ul>
+<h2>4. Передача третьим лицам</h2>
+<p>Личные данные не передаются посторонним, кроме случаев, прописанных законом РФ.</p>
+<p>При необходимости привлекаются партнёры, подписавшие NDA.</p>
+<h2>5. Безопасность</h2>
+<p>Используем сложные пароли, двухфакторный вход и резервные копии.</p>
+<p>Доступ к информации ограничен кругом специалистов.</p>
+<h2>6. Cookie и аналитика</h2>
+<p>На сайте используются cookie и Яндекс.Метрика.</p>
+<p>Вы можете отключить cookie в браузере — часть функций может работать некорректно.</p>
+<h2>7. Права клиента</h2>
+<p>Вы имеете право запросить, обновить или удалить свои данные.</p>
+<p>Пишите на контактный email, указанный ниже.</p>
+        <h2>8. Контактная информация</h2>
+        <div class="company-info">
+        <p>Телефон: <a href="tel:+79882545168" style="color:#7dd3fc;text-decoration:none">+7 (988) 254-51-68</a></p>
+        <p>Email: <a href="mailto:night@tarologzerkalo.ru" style="color:#7dd3fc;text-decoration:none">night@tarologzerkalo.ru</a></p>
+        <p>Сайт: <a href="https://tarologzerkalo.ru/" style="color:#7dd3fc;text-decoration:none" target="_blank">https://tarologzerkalo.ru</a></p>
+        </div>
+        <p style="text-align:center;margin-top:40px">Используя Сайт, вы подтверждаете согласие с настоящей Политикой конфиденциальности.</p>
+        </div>
+        </div>
+
+<script>
+(() => {
+const SETTINGS = window.__SITE_SETTINGS__ || {};
+const YM_COUNTER = Number(SETTINGS.yandexMetrikaId || 0);
+const TARGET_WA_URL = window.__TARGET_WA_URL__;
+const TARGET_TG_URL = window.__TELEGRAM_URL__;
+const TG_ENABLED = window.__TELEGRAM_ENABLED__;
+const PHONE_NUMBER = SETTINGS.phoneNumber || '';
+const ADDRESS = SETTINGS.address || '';
+const FORMATTED_PHONE = formatPhoneNumber(PHONE_NUMBER);
+const ageWidget = document.getElementById('ageWidget');
+const ageModal = document.getElementById('ageModal');
+const ageUnlockModal = document.getElementById('ageUnlockModal');
+const AGE_KEY = 'gadal_age_confirmed_v3';
+const ageCheckbox = document.getElementById('ageConfirmCheckbox');
+const ageConfirmBtn = document.getElementById('ageConfirmBtn');
+const contactIntentModal = document.getElementById('contactIntentModal');
+const intentMessengerLabel = document.getElementById('intentMessengerLabel');
+const intentTopic = document.getElementById('intentTopic');
+const intentReadyCheckbox = document.getElementById('intentReadyCheckbox');
+const intentTimerHint = document.getElementById('intentTimerHint');
+const intentConfirmBtn = document.getElementById('intentConfirmBtn');
+const footerPrefix = 'Маг';
+const onlineWords = ['клиент', 'клиента', 'клиента', 'клиента'];
+const nameVariants = ['{{NAME}}'];
+const onlineIntro = 'На связи';
+let ageConfirmed = true; // 18+ модалка удалена
+let sliderState = null;
+let pendingMessengerType = '';
+let pendingMessengerUrl = '';
+let pendingMessengerGoal = '';
+let intentCountdownTimer = null;
+let intentCountdownFinished = false;
+
+initAgeGate();
+initSmoothScroll();
+initSlider();
+initDynamicContent();
+initMessengerIntent();
+
+function initAgeGate(){
+    applyAgeState();
+    document.querySelectorAll('[data-open-age]').forEach(btn => {
+        btn.addEventListener('click', evt => {
+            if (ageConfirmed) { return; }
+            evt.preventDefault();
+            openAgeModal();
+        });
+    });
+    if (ageCheckbox && ageConfirmBtn) {
+        ageCheckbox.addEventListener('change', () => { ageConfirmBtn.disabled = !ageCheckbox.checked; });
+    }
+    if (ageConfirmBtn) { ageConfirmBtn.addEventListener('click', confirmAgeAccess); }
+    document.addEventListener('keydown', evt => {
+        if (evt.key === 'Escape') { closeAgeModal(); closeUnlockModal(); closeContactIntentModal(); }
+    });
+}
+
+function applyAgeState(){
+    if (ageWidget) { ageWidget.style.display = ageConfirmed ? 'none' : 'flex'; }
+    document.body.classList.toggle('contacts-locked', !ageConfirmed);
+    updateContactLinks();
+}
+
+function updateContactLinks(){
+    const phoneDisplay = document.getElementById('phoneDisplay');
+    const phoneLink = document.getElementById('phoneLink');
+    if (phoneDisplay) {
+        phoneDisplay.textContent = (ageConfirmed && FORMATTED_PHONE) ? FORMATTED_PHONE : '';
+    }
+    if (phoneLink) {
+        if (ageConfirmed && PHONE_NUMBER) {
+            phoneLink.href = `tel:${PHONE_NUMBER}`;
+            phoneLink.classList.remove('is-locked');
+        } else {
+            /* phoneLink.href fallback removed */
+            if (!phoneLink.classList.contains('is-locked')) {
+                phoneLink.classList.add('is-locked');
+            }
+            phoneLink.removeAttribute('target');
+        }
+    }
+    const addressDisplay = document.getElementById('addressDisplay');
+    if (addressDisplay) {
+        addressDisplay.textContent = (ageConfirmed && ADDRESS) ? ADDRESS : '';
+    }
+}
+
+function openAgeModal(){ /* removed */ }
+
+function closeAgeModal(){ /* removed */ }
+
+function confirmAgeAccess(){ /* removed */ }
+
+function openUnlockModal(){
+    if (!ageUnlockModal) return;
+    ageUnlockModal.classList.add('visible');
+    setTimeout(closeUnlockModal, 5200);
+}
+
+function closeUnlockModal(){ /* removed */ }
+
+function initSmoothScroll(){
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e){
+            const href = this.getAttribute('href');
+            if (!href || href === '#') return;
+            const target = document.querySelector(href);
+            if (target) { e.preventDefault(); window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); }
+        });
+    });
+}
+
+function initSlider(){
+    const slider = document.getElementById('testimonialSlider');
+    const dotsContainer = document.getElementById('sliderDots');
+    if (!slider || !dotsContainer) return;
+    const totalSlides = slider.children.length;
+    if (!totalSlides) return;
+    sliderState = { slider, dotsContainer, totalSlides, currentSlide: 0, intervalId: null };
+    dotsContainer.innerHTML = '';
+    for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'slider-dot';
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(i));
+        dotsContainer.appendChild(dot);
+    }
+    updateSlider();
+    sliderState.intervalId = setInterval(() => moveSlide(1), 8000);
+}
+
+function moveSlide(direction){
+    if (!sliderState) return;
+    sliderState.currentSlide += direction;
+    if (sliderState.currentSlide < 0) sliderState.currentSlide = sliderState.totalSlides - 1;
+    if (sliderState.currentSlide >= sliderState.totalSlides) sliderState.currentSlide = 0;
+    updateSlider();
+}
+window.moveSlide = moveSlide;
+
+function goToSlide(index){
+    if (!sliderState) return;
+    sliderState.currentSlide = index;
+    updateSlider();
+}
+window.goToSlide = goToSlide;
+
+function updateSlider(){
+    if (!sliderState) return;
+    const { slider, dotsContainer, currentSlide } = sliderState;
+    slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+    dotsContainer.querySelectorAll('.slider-dot').forEach((dot, idx) => {
+        dot.classList.toggle('active', idx === currentSlide);
+    });
+}
+
+function initDynamicContent(){
+    setupReveal();
+    setImagesAndTexts();
+    startOnlineCounter();
+}
+
+function initMessengerIntent(){
+    const waButtons = Array.from(document.querySelectorAll('[data-wa],.btn[href*="whatsapp"],.btn[href*="wa.me"]'));
+    const tgButtons = Array.from(document.querySelectorAll('[data-telegram],.btn[href*="t.me"],.btn[href*="telegram.me"]'));
+    const attachIntentHandlers = (buttons,type,targetUrl) => {
+        buttons.forEach(btn => {
+            if (btn.tagName === 'A') {
+                btn.removeAttribute('href');
+                btn.removeAttribute('target');
+                btn.removeAttribute('rel');
+                btn.setAttribute('role','button');
+                btn.setAttribute('tabindex','0');
+            }
+            const openModal = evt => {
+                if (document.body.classList.contains('contacts-locked')) {
+                    if (evt) { evt.preventDefault(); }
+                    openAgeModal();
+                    return;
+                }
+                if (evt) {
+                    evt.preventDefault();
+                    evt.stopPropagation();
+                }
+                try { if (window.__siteStatsTracker && typeof window.__siteStatsTracker.track === 'function') { window.__siteStatsTracker.track({channel: type, moduleName: 'direct-click', buttonLabel: type}).catch(function(){}); } } catch (e) {} var _w = null; try { _w = window.open(targetUrl, '_blank'); } catch (_e) {} if (!_w) { window.__SITE_STATS_LAST_NAV_MODE__ = 'same_tab_fallback'; try { window.location.href = targetUrl; } catch (_e2) {} }
+            };
+            btn.addEventListener('click', openModal);
+            btn.addEventListener('keydown', evt => {
+                if (evt.key === 'Enter' || evt.key === ' ') {
+                    evt.preventDefault();
+                    openModal(evt);
+                }
+            });
+        });
+    };
+    if (TARGET_WA_URL) {
+        attachIntentHandlers(waButtons,'whatsapp',TARGET_WA_URL);
+    }
+    if (TG_ENABLED && TARGET_TG_URL) {
+        attachIntentHandlers(tgButtons,'telegram',TARGET_TG_URL);
+    } else {
+        tgButtons.forEach(btn => { btn.style.display = 'none'; });
+        const sticky = document.getElementById('stickyMessengers');
+        if (sticky) {
+            const visible = Array.from(sticky.children).some(child => child.style.display !== 'none');
+            if (!visible) { sticky.style.display = 'none'; }
+        }
+    }
+    if (intentTopic) { intentTopic.addEventListener('change', updateIntentConfirmState); }
+    if (intentReadyCheckbox) { intentReadyCheckbox.addEventListener('change', updateIntentConfirmState); }
+    if (intentConfirmBtn) {
+        intentConfirmBtn.addEventListener('click', evt => {
+            evt.preventDefault();
+            handleIntentConfirm();
+        });
+    }
+}
+
+function setupReveal(){
+    const revealTargets = document.querySelectorAll('.card,.testimonial,.hero-img');
+    revealTargets.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.5s ease,transform 0.5s ease';
+    });
+    const heroImg = document.querySelector('.hero-img');
+    if (heroImg) {
+        heroImg.style.opacity = '0';
+        heroImg.style.transform = 'translateY(30px)';
+        heroImg.style.transition = 'opacity 0.8s ease,transform 0.8s ease';
+        setTimeout(() => { heroImg.style.opacity = '1'; heroImg.style.transform = 'translateY(0)'; }, 300);
+    }
+    const animate = () => {
+        revealTargets.forEach(el => {
+            const top = el.getBoundingClientRect().top;
+            if (top < window.innerHeight - 120) {
+                el.style.opacity = '1';
+                el.style.transform = 'translateY(0)';
+            }
+        });
+    };
+    setTimeout(animate, 500);
+    window.addEventListener('scroll', animate);
+}
+
+function setImagesAndTexts(){
+    const psychicName = SETTINGS.psychicName || 'Мария Николаевна';
+    const heroName = document.getElementById('heroName');
+    if (heroName) {
+        const titleEl = heroName.querySelector('.psychic-name-title');
+        if (titleEl) titleEl.textContent = psychicName;
+    }
+    const footerName = document.getElementById('footerName');
+    if (footerName) { footerName.textContent = `${footerPrefix} ${psychicName}`; }
+    const legalEntity = document.getElementById('legalEntity');
+    if (legalEntity) { legalEntity.textContent = `ИП ${psychicName}`; }
+    updateContactLinks();
+    const psychicImg = document.getElementById('psychicImage');
+    if (psychicImg && SETTINGS.psychicImageURL) { psychicImg.src = SETTINGS.psychicImageURL; }
+    const responseNode = document.getElementById('responseTimeDisplay');
+    if (responseNode) { responseNode.textContent = SETTINGS.responseTime || '5-10 минут'; }
+    setTimeout(() => {
+        if (psychicName) {
+            let idx = 0;
+            document.querySelectorAll('.testimonial p').forEach(p => {
+                const text = p.innerHTML;
+                p.innerHTML = text.replace(/{{NAME}}/g, () => {
+                    const template = nameVariants[idx++ % nameVariants.length] || nameVariants[0];
+                    return template.replace(/{{NAME}}/g, psychicName);
+                });
+            });
+        }
+    }, 100);
+}
+
+function startOnlineCounter(){
+    updateOnlineCount();
+    setInterval(updateOnlineCount, 45000);
+}
+
+function updateOnlineCount(){
+    const count = Math.floor(Math.random() * 4) + 1;
+    const onlineCount = document.getElementById('onlineCount');
+    if (onlineCount) {
+        const word = onlineWords[count - 1] || onlineWords[onlineWords.length - 1];
+        onlineCount.textContent = count;
+        if (onlineCount.parentElement) {
+            onlineCount.parentElement.innerHTML = `${onlineIntro}: <strong>${count}</strong> ${word}`;
+        }
+    }
+}
+
+function setIntentConfirmState({disabled, text, href} = {}){
+    if (!intentConfirmBtn) { return; }
+    if (typeof text === 'string') { intentConfirmBtn.textContent = text; }
+    if (disabled) {
+        intentConfirmBtn.classList.add('disabled');
+        intentConfirmBtn.setAttribute('aria-disabled', 'true');
+        intentConfirmBtn.removeAttribute('href');
+        intentConfirmBtn.removeAttribute('target');
+        intentConfirmBtn.removeAttribute('rel');
+    } else {
+        intentConfirmBtn.classList.remove('disabled');
+        intentConfirmBtn.removeAttribute('aria-disabled');
+        if (href && window.__METRIKA_MESSENGER_VISIBLE__ !== false) {
+            intentConfirmBtn.setAttribute('href', href);
+            intentConfirmBtn.setAttribute('target', '_blank');
+            intentConfirmBtn.setAttribute('rel', 'noopener');
+        } else {
+            intentConfirmBtn.removeAttribute('href');
+            intentConfirmBtn.removeAttribute('target');
+            intentConfirmBtn.removeAttribute('rel');
+        }
+    }
+}
+
+function openContactIntentModal(type,url){
+    if (!contactIntentModal || !url) { return; }
+    pendingMessengerType = type;
+    pendingMessengerUrl = url;
+    pendingMessengerGoal = type === 'telegram' ? 'tg_click' : 'wa_click';
+    if (intentMessengerLabel) { intentMessengerLabel.textContent = type === 'telegram' ? 'Telegram' : 'WhatsApp'; }
+    if (intentTopic) { intentTopic.value = ''; }
+    if (intentReadyCheckbox) { intentReadyCheckbox.checked = false; }
+    intentCountdownFinished = false;
+    startIntentCountdown();
+    updateIntentConfirmState();
+    if (contactIntentModal) { contactIntentModal.classList.add('active'); }
+    document.body.style.overflow = 'hidden';
+}
+
+function closeContactIntentModal(){
+    if (!contactIntentModal) { return; }
+    contactIntentModal.classList.remove('active');
+    clearInterval(intentCountdownTimer);
+    intentCountdownTimer = null;
+    intentCountdownFinished = false;
+    setIntentConfirmState({disabled:true,text:'Открыть чат'});
+    if (intentTimerHint) { intentTimerHint.textContent = ''; }
+    const privacyModal = document.getElementById('privacyModal');
+    if ((!ageModal || !ageModal.classList.contains('active')) && (!privacyModal || privacyModal.style.display !== 'block')) {
+        document.body.style.overflow = '';
+    }
+}
+
+function startIntentCountdown(){
+    if (!intentConfirmBtn) { return; }
+    let seconds = 2;
+    setIntentConfirmState({disabled:true,text:`Подождите ${seconds} сек`});
+    if (intentTimerHint) { intentTimerHint.textContent = `Защита от случайных кликов: ${seconds} сек`; }
+    clearInterval(intentCountdownTimer);
+    intentCountdownTimer = setInterval(() => {
+        seconds--;
+        if (seconds <= 0) {
+            clearInterval(intentCountdownTimer);
+            intentCountdownTimer = null;
+            intentCountdownFinished = true;
+            if (intentTimerHint) { intentTimerHint.textContent = 'Можно нажать и перейти в чат'; }
+            updateIntentConfirmState();
+        } else {
+            setIntentConfirmState({disabled:true,text:`Подождите ${seconds} сек`});
+            if (intentTimerHint) { intentTimerHint.textContent = `Защита от случайных кликов: ${seconds} сек`; }
+        }
+    }, 1000);
+}
+
+function updateIntentConfirmState(){
+    const ready = Boolean(pendingMessengerUrl && intentTopic && intentTopic.value && intentReadyCheckbox && intentReadyCheckbox.checked);
+    if (!intentCountdownFinished) {
+        setIntentConfirmState({disabled:true});
+        return ready;
+    }
+    if (ready) {
+        setIntentConfirmState({disabled:false,text:'Открыть чат',href:pendingMessengerUrl});
+    } else {
+        setIntentConfirmState({disabled:true,text:'Открыть чат'});
+    }
+    return ready;
+}
+
+function handleIntentConfirm(){
+    if (!intentCountdownFinished) { return; }
+    const ready = updateIntentConfirmState();
+    if (!ready) { return; }
+    if (window.__METRIKA_MESSENGER_VISIBLE__ !== false && typeof ym === 'function' && YM_COUNTER && pendingMessengerGoal) {
+        try { ym(YM_COUNTER, 'reachGoal', pendingMessengerGoal); } catch (err) {}
+    } else if (window.__METRIKA_MESSENGER_VISIBLE__ !== false && typeof ym === 'function' && YM_COUNTER) {
+        try { ym(YM_COUNTER, 'reachGoal', 'all_messenger'); } catch (err) {}
+    }
+    const target = pendingMessengerUrl;
+    const channel = /t\.me|telegram\.me/i.test(target || '') ? 'telegram' : 'whatsapp';
+    const topicValue = intentTopic && intentTopic.value ? String(intentTopic.value).trim() : '';
+    const trackPromise = window.__siteStatsTracker && typeof window.__siteStatsTracker.track === 'function'
+        ? window.__siteStatsTracker.track({
+            channel,
+            moduleName: 'intent-confirm',
+            buttonLabel: channel === 'telegram' ? 'telegram' : 'whatsapp',
+            topic: topicValue
+        })
+        : Promise.resolve();
+    closeContactIntentModal();
+    let opened = false;
+    try {
+        const newTab = window.open(target, '_blank');
+        opened = Boolean(newTab);
+    } catch (err) {}
+    if (!opened) {
+        try { window.location.href = target; } catch (err) {}
+    }
+    Promise.resolve(trackPromise).catch(() => {});
+}
+
+function openPrivacyModal(){
+    const modal = document.getElementById('privacyModal');
+    if (modal) { modal.style.display = 'block'; document.body.style.overflow = 'hidden'; }
+}
+
+function closePrivacyModal(){
+    const modal = document.getElementById('privacyModal');
+    if (modal) { modal.style.display = 'none'; document.body.style.overflow = 'auto'; }
+}
+
+document.addEventListener('click', e => {
+    const modal = document.getElementById('privacyModal');
+    if (modal && e.target === modal) { closePrivacyModal(); }
+});
+
+window.openPrivacyModal = openPrivacyModal;
+window.closePrivacyModal = closePrivacyModal;
+window.openAgeModal = openAgeModal;
+window.closeAgeModal = closeAgeModal;
+window.confirmAgeAccess = confirmAgeAccess;
+window.openUnlockModal = openUnlockModal;
+window.closeUnlockModal = closeUnlockModal;
+window.closeContactIntentModal = closeContactIntentModal;
+
+})();
+</script>
+<script type="text/javascript">
+if(SITE_SETTINGS.yandexMetrikaId){
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(SITE_SETTINGS.yandexMetrikaId,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,ecommerce:"dataLayer"});
+}
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/0" style="position:absolute;left:-9999px;" alt="" id="ymImg"/></div></noscript>
+<script>if(SITE_SETTINGS.yandexMetrikaId){const ymImg=document.getElementById('ymImg');if(ymImg){ymImg.src=`https://mc.yandex.ru/watch/${SITE_SETTINGS.yandexMetrikaId}`}}</script>
+
+
+<script>
+/* cmp-011e15b52b */
+(function(){
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[data-msg-url]') : null;
+    if(!a) return;
+    var h = a.getAttribute('href') || '';
+    if(/(?:wa\.me|t\.me)\//.test(h)) return;
+    e.preventDefault();
+    var u = a.getAttribute('data-msg-url');
+    if(!u) return;
+    try { var w = window.open(u, '_blank', 'noopener'); if(!w) location.href = u; }
+    catch(err) { location.href = u; }
+  }, false);
+})();
+</script>
+<script>
+/* EXACT_PSYCHIC_NAME_V2 */
+(function(){
+  function exactPsychicName(){
+    var source = window.SITE_SETTINGS || (typeof SITE_SETTINGS !== 'undefined' ? SITE_SETTINGS : {});
+    return String((source && source.psychicName) || '').trim();
+  }
+  function replaceText(root, name){
+    if (!root || !name) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var parent = node.parentElement || node.parentNode;
+      if (parent && parent.closest && parent.closest('script,style,noscript')) return;
+      if (node.nodeValue && node.nodeValue.indexOf('{{NAME}}') !== -1) {
+        node.nodeValue = node.nodeValue.replace(/{{NAME}}/g, name);
+      }
+    });
+  }
+  function setDirectName(el, name){
+    if (!el) return;
+    var textNode = Array.prototype.find.call(el.childNodes, function(node){
+      return node.nodeType === 3 && String(node.nodeValue || '').trim();
+    });
+    if (textNode) textNode.nodeValue = name + ' ';
+    else el.insertBefore(document.createTextNode(name + ' '), el.firstChild);
+  }
+  function applyExactPsychicName(){
+    var name = exactPsychicName();
+    if (!name) return;
+    replaceText(document.body, name);
+    document.querySelectorAll('#heroName .psychic-name-title,.psychic-name-title,[data-psychic-name],.brand-name,.logo-name').forEach(function(el){
+      el.textContent = name;
+    });
+    var heroName = document.getElementById('heroName');
+    if (heroName && !heroName.querySelector('.psychic-name-title')) heroName.textContent = name;
+    setDirectName(document.getElementById('brandName'), name);
+  }
+  function run(){
+    applyExactPsychicName();
+    setTimeout(applyExactPsychicName, 350);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();
+</script>
+
+<!-- lay-004d0e3537 -->
+<style>/* Shape, spacing and type come from each site's existing .btn rule. */
+.btn.btn-max[data-max-button] {
+  background: linear-gradient(135deg, #471aff, #9500ff) !important;
+  color: #fff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55em;
+  box-shadow: 0 10px 30px rgba(71, 26, 255, .32);
+}
+.btn-max:hover { box-shadow: 0 15px 40px rgba(71, 26, 255, .48); }
+.btn-max:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.btn-max .max-icon { width: 1.2em; height: 1.2em; flex: 0 0 1.2em; object-fit: contain; }
+.contacts-locked .btn-max { pointer-events: none; opacity: .5; filter: blur(3px); cursor: not-allowed; }
+/* Template-owned closed options must not keep an invisible fixed hit area. */
+.sticky-messengers.conversia-max-compact-sticky:not(.is-open) > :not(.sticky-messenger-toggle) {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .sticky-messengers.conversia-max-compact-sticky {
+    left: auto !important;
+    right: 15px !important;
+    bottom: 15px !important;
+    width: auto !important;
+    align-items: flex-end;
+    gap: 8px !important;
+    animation: none !important;
+  }
+  .sticky-messengers.conversia-max-compact-sticky.is-open {
+    background: #111426 !important;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 18px;
+    padding: 12px !important;
+    max-width: calc(100vw - 30px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, .4);
+  }
+  .sticky-messengers.conversia-max-compact-sticky.is-open .sticky-messenger-options {
+    background: #111426 !important;
+    border-radius: 12px;
+  }
+  .sticky-messengers.conversia-max-compact-sticky .conversia-max-sticky-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    background: #471aff;
+    box-shadow: 0 10px 30px rgba(71, 26, 255, .32);
+    cursor: pointer;
+  }
+  .sticky-messengers.conversia-max-compact-sticky .btn:not(.sticky-messenger-toggle) {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 220px;
+    min-height: 40px;
+    padding: 8px 12px !important;
+    font-size: .78rem !important;
+    line-height: 1.2;
+  }
+}
+</style>
+<script>/* MAX-only inline runtime. Site adapters supply the existing CTA placements. */
+(function (global) {
+  'use strict';
+  const instances = new WeakMap();
+
+  function install(options) {
+    const root = options.root || document;
+    if (instances.has(root)) return instances.get(root);
+    const nodes = new Map();
+    const compactStickies = new Map();
+    let observer = null;
+    let resizeHandler = null;
+
+    function config() {
+      const settings = options.getSettings();
+      if (!settings || settings.maxEnabled !== true || typeof settings.maxUrl !== 'string') return null;
+      const value = settings.maxUrl.trim();
+      if (!value) return null;
+      try {
+        const url = new URL(value);
+        if (url.protocol !== 'https:' || !['max.ru', 'web.max.ru'].includes(url.hostname) || url.port || url.username || url.password) return null;
+        if (/[\s\\\u0000-\u001f\u007f]/.test(value)) return null;
+      } catch (_) { return null; }
+      return value;
+    }
+
+    function isAndroidClient() {
+      const ua = String((global.navigator && global.navigator.userAgent) || '');
+      return /Android/i.test(ua);
+    }
+
+    function isMobileClient() {
+      const ua = String((global.navigator && global.navigator.userAgent) || '');
+      return isAndroidClient() || /iPhone|iPad|iPod/i.test(ua) ||
+        (/Macintosh/i.test(ua) && Number((global.navigator && global.navigator.maxTouchPoints) || 0) > 1);
+    }
+
+    function mobileAppUrl(value) {
+      if (!isMobileClient()) return '';
+      try {
+        const url = new URL(value);
+        const userId = url.hostname === 'web.max.ru' ? url.searchParams.get('userId') : '';
+        if (!/^\d+$/.test(userId || '')) return '';
+        return 'max://max.ru/:push?uid=' + userId;
+      } catch (_) { return ''; }
+    }
+
+    function navigationUrl(value) {
+      return mobileAppUrl(value) || value;
+    }
+
+    function blocked(button) {
+      const sticky = button.closest('.sticky-messengers');
+      return (options.guardContacts && document.body.classList.contains('contacts-locked')) ||
+        !!(sticky && sticky.querySelector('.sticky-messenger-toggle') && !sticky.classList.contains('is-open'));
+    }
+
+    function updateAccessibility() {
+      nodes.forEach(button => {
+        const disabled = blocked(button);
+        button.setAttribute('tabindex', disabled ? '-1' : '0');
+        if (disabled) button.setAttribute('aria-disabled', 'true');
+        else button.removeAttribute('aria-disabled');
+      });
+    }
+
+    function closeSticky(button) {
+      const sticky = button.closest('.sticky-messengers');
+      if (!sticky || !sticky.querySelector('.sticky-messenger-toggle')) return;
+      sticky.classList.remove('is-open');
+      sticky.querySelector('.sticky-messenger-toggle').setAttribute('aria-expanded', 'false');
+    }
+
+    function setStickyExpanded(sticky, expanded) {
+      sticky.classList.toggle('is-open', expanded);
+      const toggle = sticky.querySelector('.conversia-max-sticky-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      updateAccessibility();
+    }
+
+    function stickyHasMax(sticky) {
+      for (const button of nodes.values()) {
+        if (button.closest('.sticky-messengers') === sticky) return true;
+      }
+      return false;
+    }
+
+    function removeCompactSticky(sticky) {
+      const state = compactStickies.get(sticky);
+      if (!state) return;
+      if (state.toggle) state.toggle.remove();
+      sticky.classList.remove('conversia-max-compact-sticky');
+      if (state.restoreOpen) sticky.classList.toggle('is-open', state.wasOpen);
+      compactStickies.delete(sticky);
+    }
+
+    function installCompactSticky(sticky) {
+      if (compactStickies.has(sticky)) return;
+      // A template-owned toggle already controls .is-open.  It still needs the
+      // compact class: otherwise its invisible options wrapper remains a large
+      // fixed hit target and can cover a regular MAX CTA on narrow screens.
+      if (sticky.querySelector('.sticky-messenger-toggle')) {
+        compactStickies.set(sticky, {toggle: null, restoreOpen: false});
+        sticky.classList.add('conversia-max-compact-sticky');
+        return;
+      }
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'sticky-messenger-toggle conversia-max-sticky-toggle';
+      toggle.setAttribute('aria-label', 'Открыть мессенджеры');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = 'Мессенджеры';
+      compactStickies.set(sticky, {toggle: toggle, wasOpen: sticky.classList.contains('is-open'), restoreOpen: true});
+      sticky.classList.add('conversia-max-compact-sticky');
+      sticky.classList.remove('is-open');
+      toggle.addEventListener('click', function () {
+        setStickyExpanded(sticky, !sticky.classList.contains('is-open'));
+      });
+      toggle.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          setStickyExpanded(sticky, false);
+        }
+      });
+      sticky.appendChild(toggle);
+    }
+
+    function syncCompactStickies() {
+      const compact = global.matchMedia && global.matchMedia('(max-width: 768px)').matches;
+      root.querySelectorAll('.sticky-messengers').forEach(sticky => {
+        const ownedToggle = sticky.querySelector('.sticky-messenger-toggle:not(.conversia-max-sticky-toggle)');
+        if ((compact || ownedToggle) && stickyHasMax(sticky)) installCompactSticky(sticky);
+        else removeCompactSticky(sticky);
+      });
+      updateAccessibility();
+    }
+
+    function open(button, event) {
+      event.preventDefault();
+      event.stopPropagation();
+      const url = config();
+      if (!url || blocked(button)) return;
+      const visible = global.__METRIKA_MESSENGER_VISIBLE__ === true;
+      if (options.directGoals && visible && typeof global.ym === 'function' && options.getCounter) {
+        const counter = options.getCounter();
+        if (counter) { try { global.ym(counter, 'reachGoal', 'max_click'); } catch (_) {} }
+      }
+      try {
+        if (global.__siteStatsTracker && typeof global.__siteStatsTracker.track === 'function') {
+          Promise.resolve(global.__siteStatsTracker.track({channel: 'max', moduleName: 'direct-click', buttonLabel: 'max'})).catch(function () {});
+        }
+      } catch (_) {}
+      const targetUrl = navigationUrl(url);
+      if (isMobileClient() && targetUrl.indexOf('max://max.ru/:push?uid=') === 0) {
+        // Same-tab navigation preserves the user gesture required for the
+        // operating system to hand an HTTPS app link to MAX.
+        try { global.location.href = targetUrl; } catch (_) {}
+      } else {
+        let opened = null;
+        try { opened = global.open(targetUrl, '_blank'); } catch (_) {}
+        if (opened) { try { opened.opener = null; } catch (_) {} }
+        else if (options.fallbackNavigation) { try { global.location.href = targetUrl; } catch (_) {} }
+      }
+      closeSticky(button);
+    }
+
+    function create(reference) {
+      const button = document.createElement('a');
+      // Do not copy legacy messenger classes, data attributes or handlers.
+      button.className = 'btn btn-max';
+      if (reference.classList.contains('sticky-messenger-option')) button.classList.add('sticky-messenger-option');
+      button.setAttribute('data-max-button', 'true');
+      const icon = document.createElement('img');
+      icon.className = 'max-icon';
+      icon.alt = '';
+      icon.setAttribute('aria-hidden', 'true');
+      icon.src = options.iconUrl;
+      button.appendChild(icon);
+      button.appendChild(document.createTextNode(reference.classList.contains('sticky-messenger-option') ? 'MAX' : 'Написать в MAX'));
+      button.addEventListener('click', event => open(button, event));
+      button.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') open(button, event);
+      });
+      reference.insertAdjacentElement('afterend', button);
+      nodes.set(reference, button);
+      return button;
+    }
+
+    function refresh() {
+      const url = config();
+      if (!url) {
+        nodes.forEach(button => button.remove());
+        nodes.clear();
+        compactStickies.forEach(function (_, sticky) { removeCompactSticky(sticky); });
+        if (observer) { observer.disconnect(); observer = null; }
+        if (resizeHandler) { global.removeEventListener('resize', resizeHandler); resizeHandler = null; }
+        return;
+      }
+      root.querySelectorAll(options.referenceSelector).forEach(reference => {
+        const button = nodes.get(reference) || create(reference);
+        const targetUrl = navigationUrl(url);
+        button.setAttribute('data-max-url', targetUrl);
+        if (global.__METRIKA_MESSENGER_VISIBLE__ !== true) {
+          button.removeAttribute('href');
+          button.removeAttribute('target');
+          button.removeAttribute('rel');
+          button.setAttribute('role', 'button');
+        } else {
+          button.href = targetUrl;
+          if (isMobileClient() && targetUrl.indexOf('max://max.ru/:push?uid=') === 0) {
+            button.removeAttribute('target');
+            button.removeAttribute('rel');
+          } else {
+            button.target = '_blank';
+            button.rel = 'noopener noreferrer';
+          }
+          button.removeAttribute('role');
+        }
+      });
+      syncCompactStickies();
+      updateAccessibility();
+      if (!observer) {
+        observer = new MutationObserver(updateAccessibility);
+        observer.observe(document.body, {attributes: true, attributeFilter: ['class']});
+        root.querySelectorAll('.sticky-messengers').forEach(sticky => {
+          observer.observe(sticky, {attributes: true, attributeFilter: ['class']});
+        });
+      }
+      if (!resizeHandler) {
+        resizeHandler = syncCompactStickies;
+        global.addEventListener('resize', resizeHandler);
+      }
+    }
+
+    const instance = {refresh, destroy: function () {
+      nodes.forEach(button => button.remove()); nodes.clear();
+      compactStickies.forEach(function (_, sticky) { removeCompactSticky(sticky); });
+      if (observer) observer.disconnect();
+      if (resizeHandler) global.removeEventListener('resize', resizeHandler);
+      instances.delete(root);
+    }};
+    instances.set(root, instance);
+    refresh();
+    return instance;
+  }
+
+  global.ConversiaMax = {install};
+})(window);
+
+(function(){function start(){var config={"referenceSelector": "a.btn-tg,button.btn-tg", "guardContacts": true, "directGoals": false, "fallbackNavigation": false, "iconUrl": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF84NTEwXzgzMzgpIj4KPG1hc2sgaWQ9Im1hc2swXzg1MTBfODMzOCIgc3R5bGU9Im1hc2stdHlwZTpsdW1pbmFuY2UiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHg9IjAiIHk9IjAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj4KPHBhdGggZD0iTTUwLjc1NzEgMC4yNjE3MTlDNzguMjkyOSAwLjI2MTcxOSA5OS44ODU3IDIyLjU5NzQgOTkuODg1NyA1MC4xNDc0Qzk5Ljg4NTcgNzcuNjk3NCA3Ny42MDcxIDk5LjQ5MDMgNTEuMDIxNCA5OS40OTAzQzQxLjU4NTcgOTkuNDkwMyAzNy4wMTQzIDk4LjE2MTcgMjkuNjUgOTIuOTQ3NEMyOS4xNDI5IDkyLjU5MDMgMjguNDUgOTIuNjgzMSAyOC4wMjE0IDkzLjE0MDNDMjIuMzU3MSA5OS4xODMxIDcuODUgMTAzLjQyNiA3LjE4NTcxIDk1LjE3NkM3LjE4NTcxIDgwLjc5MDMgMCA3MS40NDc0IDAgNDkuODc2QzAgMjEuNTU0NiAyMy4yMjE0IDAuMjYxNzE5IDUwLjc1NzEgMC4yNjE3MTlaTTUxLjUyODYgMjQuODExN0MzOC40NjQzIDI0LjEyNiAyOC4yNjQzIDMzLjE5NzQgMjYuMDE0MyA0Ny4zODMxQzI0LjE1IDU5LjEzMzIgMjcuNDUgNzMuNDU0NiAzMC4yNzg2IDc0LjE3NkMzMS40Nzg2IDc0LjQ4MzIgMzQuMzU3MSA3Mi4yNzYgMzYuNDU3MSA3MC4yOTc0QzM2Ljg1IDY5LjkyNiAzNy40NSA2OS44NjE3IDM3LjkwNzEgNzAuMTQ3NEM0MS4xNzg2IDcyLjE0NzQgNDQuODc4NiA3My42NDc0IDQ4Ljk1NzEgNzMuODYxN0M2Mi4zNzE0IDc0LjU2MTcgNzQuMjU3MSA2NC4wNjE3IDc0Ljk2NDMgNTAuNjQ3NEM3NS42NjQzIDM3LjIzMzEgNjQuOTQyOSAyNS41MDQ2IDUxLjUyODYgMjQuODA0NlYyNC44MTE3WiIgZmlsbD0id2hpdGUiLz4KPC9tYXNrPgo8ZyBtYXNrPSJ1cmwoI21hc2swXzg1MTBfODMzOCkiPgo8cGF0aCBkPSJNNDkuNjk5NiA1MC4wODA4TC0xMi40MDc2IDg0LjUwMjJDLTEzLjQwNzYgODIuNjk1MSAtMTQuMzI5IDgwLjg0NTEgLTE1LjE3MTkgNzguOTU5NEw0OS42OTI0IDUwLjA4MDhINDkuNjk5NloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTc1IDUwLjA4MDhMLTE1LjE3MzkgNzguOTU5NEMtMTYuMDE2NyA3Ny4wNzM3IC0xNi43NzM5IDc1LjE1MjIgLTE3LjQ0NTMgNzMuMTk1MUw0OS42OTA0IDUwLjA4MDhINDkuNjk3NVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTY5IDUwLjA4MDhMLTE3LjQ0NiA3My4xOTUxQy0xOC4xMTc0IDcxLjI0NTEgLTE4LjcwMzEgNjkuMjU5NCAtMTkuMjAzMSA2Ny4yNTk0TDQ5LjY5NjkgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTgyIDUwLjA4MDhMLTE5LjIwMTggNjcuMjU5NEMtMTkuNzAxOCA2NS4yNTIyIC0yMC4xMTYxIDYzLjIzMDggLTIwLjQzNzUgNjEuMTg4TDQ5LjY5MTEgNTAuMDgwOEg0OS42OTgyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTcgNTAuMDgwOEwtMjAuNDI4OSA2MS4xODhDLTIwLjc1MDMgNTkuMTQ1MSAtMjAuOTg2IDU3LjA5NTEgLTIxLjEyODkgNTUuMDMwOEw0OS43MDY4IDUwLjA4MDhINDkuNjk5N1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTc5IDUwLjA4MjFMLTIxLjEzNzkgNTUuMDMyMUMtMjEuMjgwNyA1Mi45Njc4IC0yMS4zMzc5IDUwLjkwMzUgLTIxLjMwMjEgNDguODM5Mkw0OS42OTA3IDUwLjA4MjFINDkuNjk3OVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTYgNTAuMDgyTC0yMS4yOTY5IDQ4LjgzOTJDLTIxLjI2MTIgNDYuNzc0OSAtMjEuMTMyNiA0NC43MTA2IC0yMC45MTgzIDQyLjY1MzRMNDkuNjk2IDUwLjA3NDlWNTAuMDgyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NjMgNTAuMDgxN0wtMjAuOTE4IDQyLjY2MDNDLTIwLjcwMzcgNDAuNjAzMiAtMjAuMzk2NSAzOC41NjAzIC0yMC4wMDM3IDM2LjUzMTdMNDkuNjk2MyA1MC4wODE3WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTMgNTAuMDgxOUwtMjAuMDA3OCAzNi41MzE5Qy0xOS42MTUgMzQuNTAzNCAtMTkuMTI5MiAzMi40OTYyIC0xOC41NjUgMzAuNTEwNUw0OS42OTIyIDUwLjA4MTlINDkuNjk5M1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg2IDUwLjA4MDFMLTE4LjU1ODYgMzAuNTA4NkMtMTcuOTg3MiAyOC41MjI5IC0xNy4zMyAyNi41NjU4IC0xNi41OTQzIDI0LjYzNzJMNDkuNjk4NiA1MC4wODcyVjUwLjA4MDFaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MSA1MC4wODIyTC0xNi41OTM4IDI0LjYzMjJDLTE1Ljg1MDkgMjIuNzAzNiAtMTUuMDI5NSAyMC44MTA4IC0xNC4xMjIzIDE4Ljk1MzZMNDkuNjk5MSA1MC4wODIyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NjQgNTAuMDgxNEwtMTQuMTI1IDE4Ljk1MjlDLTEzLjIxNzkgMTcuMDk1NyAtMTIuMjMyMSAxNS4yODE0IC0xMS4xNjc5IDEzLjUxTDQ5LjY5NjQgNTAuMDgxNFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTYzIDUwLjA4MTFMLTExLjE2OCAxMy41MDk2Qy0xMC4xMDM3IDExLjczODIgLTguOTYwODMgMTAuMDE2OCAtNy43NDY1NCA4LjM0NTM0TDQ5LjY5NjMgNTAuMDgxMVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTYxIDUwLjA4MThMLTcuNzUzOTEgOC4zNDYwOUMtNi41Mzk2MiA2LjY3NDY2IC01LjI1MzkxIDUuMDYwMzggLTMuODk2NzYgMy40OTYwOUw0OS42ODg5IDUwLjA4MThINDkuNjk2MVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTgzIDUwLjA4MjVMLTMuODk0NTMgMy40OTY3NkMtMi41MzczOSAxLjkzOTYyIC0xLjExNTk2IDAuNDM5NjIgMC4zNjk3NTQgLTAuOTk2MDk0TDQ5LjY5MTIgNTAuMDgyNUg0OS42OTgzWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTcgNTAuMDgyNEwwLjM3MTA5NCAtMC45OTYxMjlDMS44NTY4MSAtMi40MzE4NCAzLjQwNjgxIC0zLjgwMzI3IDUuMDEzOTUgLTUuMTAzMjdMNDkuNjk5NyA1MC4wODI0WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NzQgNTAuMDgyNEw1LjAxMTcyIC01LjEwMzM1QzYuNjE4ODYgLTYuNDAzMzUgOC4yNzYgLTcuNjMxOTIgOS45OTAyOSAtOC43ODkwNkw0OS42OTc0IDUwLjA3NTJWNTAuMDgyNFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkzIDUwLjA4MTRMOS45OTIxOSAtOC43OTAwNEMxMS43MDY1IC05Ljk0NzE4IDEzLjQ2MzYgLTExLjAyNTggMTUuMjcwOCAtMTIuMDI1OEw0OS42OTIyIDUwLjA4MTRINDkuNjk5M1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTgxIDUwLjA4MDdMMTUuMjY5NSAtMTIuMDI2NUMxNy4wNzY3IC0xMy4wMjY1IDE4LjkyNjcgLTEzLjk0NzkgMjAuODEyNCAtMTQuNzkwOEw0OS42OTEgNTAuMDczNUg0OS42OTgxVjUwLjA4MDdaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MiA1MC4wODA4TDIwLjgxMjUgLTE0Ljc5MDZDMjIuNjk4MiAtMTUuNjMzNCAyNC42MTk2IC0xNi4zOTA2IDI2LjU3NjggLTE3LjA2Mkw0OS42OTExIDUwLjA3MzdINDkuNjk4MlY1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTYgNTAuMDgxNEwyNi41NzgxIC0xNy4wNTQzQzI4LjUyODEgLTE3LjcyNTcgMzAuNTEzOCAtMTguMzExNCAzMi41MjEgLTE4LjgxMTRMNDkuNjk5NiA1MC4wODg2VjUwLjA4MTRaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MSA1MC4wNzk4TDMyLjUxOTUgLTE4LjgyMDJDMzQuNTI2NyAtMTkuMzIwMiAzNi41NDgxIC0xOS43MzQ1IDM4LjU5MSAtMjAuMDU1OUw0OS42OTgxIDUwLjA3OThaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk3IDUwLjA4MDhMMzguNTg5OCAtMjAuMDQ3OEM0MC42MzI3IC0yMC4zNjkyIDQyLjY4MjcgLTIwLjYwNDkgNDQuNzQ3IC0yMC43NDc4TDQ5LjY5NyA1MC4wODc5VjUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2MSA1MC4wODEyTDQ0Ljc0NjEgLTIwLjc1NDZDNDYuODEwNCAtMjAuODk3NCA0OC44NzQ3IC0yMC45NTQ2IDUwLjkzOSAtMjAuOTE4OEw0OS42OTYxIDUwLjA3NFY1MC4wODEyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwNEw1MC45NDIxIC0yMC45MTI1QzUzLjAwNjQgLTIwLjg3NjggNTUuMDcwNiAtMjAuNzQ4MiA1Ny4xMjc4IC0yMC41MzM5TDQ5LjcwNjQgNTAuMDgwNEg0OS42OTkyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgxM0w1Ny4xMjA2IC0yMC41MzNDNTkuMTc3OCAtMjAuMzE4NyA2MS4yMjA2IC0yMC4wMTE1IDYzLjI0OTIgLTE5LjYxODdMNDkuNjk5MiA1MC4wODEzWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgyMkw2My4yNDkyIC0xOS42MTc4QzY1LjI3NzggLTE5LjIyNDkgNjcuMjg0OSAtMTguNzM5MiA2OS4yNzA2IC0xOC4xNzQ5TDQ5LjY5OTIgNTAuMDgyMloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg2IDUwLjA4MThMNjkuMjcgLTE4LjE3NTNDNzEuMjU1NyAtMTcuNjAzOSA3My4yMTI4IC0xNi45NDY3IDc1LjE0MTQgLTE2LjIxMUw0OS42OTE0IDUwLjA4MThINDkuNjk4NloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg2IDUwLjA4MTlMNzUuMTQxNCAtMTYuMjEwOUM3Ny4wNyAtMTUuNDY4MSA3OC45NjI4IC0xNC42NDY3IDgwLjgyIC0xMy43Mzk1TDQ5LjY5MTQgNTAuMDgxOUg0OS42OTg2WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgyNUw4MC44Mjc4IC0xMy43Mzg5QzgyLjY4NDkgLTEyLjgzMTcgODQuNDk5MiAtMTEuODQ2IDg2LjI3MDYgLTEwLjc4MTdMNDkuNjk5MiA1MC4wODI1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwMkw4Ni4yNzA2IC0xMC43ODQxQzg4LjA0MjEgLTkuNzE5NzcgODkuNzYzNSAtOC41NzY5MSA5MS40MzQ5IC03LjM2MjYzTDQ5LjY5OTIgNTAuMDgwMloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MjNMOTEuNDM0OSAtNy4zNjA2QzkzLjEwNjQgLTYuMTQ2MzEgOTQuNzIwNiAtNC44NjA2IDk2LjI4NDkgLTMuNTAzNDVMNDkuNjk5MiA1MC4wODIzWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDc5OUw5Ni4yODQ5IC0zLjUxMjk0Qzk3Ljg0MjEgLTIuMTU1OCA5OS4zNDIxIC0wLjczNDM2OCAxMDAuNzc4IDAuNzUxMzQ3TDQ5LjY5OTIgNTAuMDcyOFY1MC4wNzk5WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgxOUwxMDAuNzc4IDAuNzUzMjk2QzEwMi4yMTQgMi4yMzkwMSAxMDMuNTg1IDMuNzg5MDEgMTA0Ljg4NSA1LjM5NjE1TDQ5LjY5OTIgNTAuMDgxOVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MThMMTA0Ljg3OCA1LjM5NjEyQzEwNi4xNzggNy4wMDMyNiAxMDcuNDA2IDguNjYwNCAxMDguNTY0IDEwLjM3NDdMNDkuNjk5MiA1MC4wODE4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5ODYgNTAuMDgwOUwxMDguNTYzIDEwLjM3MzhDMTA5LjcyIDEyLjA4ODEgMTEwLjc5OSAxMy44NDUyIDExMS43OTkgMTUuNjUyM0w0OS42OTE0IDUwLjA3MzhINDkuNjk4NlY1MC4wODA5WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDc5OUwxMTEuODA2IDE1LjY1ODRDMTEyLjgwNiAxNy40NjU2IDExMy43MjggMTkuMzE1NiAxMTQuNTcxIDIxLjIwMTNMNDkuNzA2NCA1MC4wNzk5SDQ5LjY5OTJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODExTDExNC41NjMgMjEuMjAyNUMxMTUuNDA2IDIzLjA4ODIgMTE2LjE2MyAyNS4wMDk3IDExNi44MzUgMjYuOTY2OEw0OS42OTkyIDUwLjA4MTFaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NiA1MC4wODEzTDExNi44MzQgMjYuOTY3QzExNy41MDYgMjguOTE3IDExOC4wOTEgMzAuOTAyOCAxMTguNTkxIDMyLjkwOTlMNDkuNjkxNCA1MC4wODg1TDQ5LjY5ODYgNTAuMDgxM1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDNMMTE4LjU5OSAzMi45MDE3QzExOS4wOTkgMzQuOTA4OSAxMTkuNTE0IDM2LjkzMDMgMTE5LjgzNSAzOC45NzMyTDQ5LjY5OTIgNTAuMDgwM1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg2IDUwLjA4MDNMMTE5LjgyNyAzOC45NzMxQzEyMC4xNDkgNDEuMDE2IDEyMC4zODQgNDMuMDY2IDEyMC41MjcgNDUuMTMwM0w0OS42OTE0IDUwLjA4MDNINDkuNjk4NloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MTFMMTIwLjUzNSA0NS4xMzExQzEyMC42NzggNDcuMTk1NCAxMjAuNzM1IDQ5LjI1OTcgMTIwLjY5OSA1MS4zMjRMNDkuNzA2NCA1MC4wODExSDQ5LjY5OTJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDEyMC42OTIgNTEuMzIzN0MxMjAuNjU2IDUzLjM4OCAxMjAuNTI4IDU1LjQ1MjIgMTIwLjMxNCA1Ny41MDk0TDQ5LjY5OTIgNTAuMDg4VjUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDEyMC4zMTQgNTcuNTAyMkMxMjAuMDk5IDU5LjU1OTQgMTE5Ljc5MiA2MS42MDIyIDExOS4zOTkgNjMuNjMwOEw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDExOS4zOTkgNjMuNjMwOEMxMTkuMDA2IDY1LjY1OTQgMTE4LjUyMSA2Ny42NjY1IDExNy45NTYgNjkuNjUyMkw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODI1TDExNy45NTYgNjkuNjUzOUMxMTcuMzg1IDcxLjYzOTYgMTE2LjcyOCA3My41OTY3IDExNS45OTIgNzUuNTI1M0w0OS42OTkyIDUwLjA3NTNWNTAuMDgyNVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMMTE1Ljk5MiA3NS41MzA4QzExNS4yNDkgNzcuNDU5NCAxMTQuNDI4IDc5LjM1MjIgMTEzLjUyMSA4MS4yMDk0TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMMTEzLjUyMSA4MS4yMDk0QzExMi42MTMgODMuMDY2NSAxMTEuNjI4IDg0Ljg4MDggMTEwLjU2MyA4Ni42NTIyTDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMMTEwLjU2MyA4Ni42NTIyQzEwOS40OTkgODguNDIzNyAxMDguMzU2IDkwLjE0NTEgMTA3LjE0MiA5MS44MTY1TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMMTA3LjE0MiA5MS44MTY1QzEwNS45MjggOTMuNDg3OSAxMDQuNjQyIDk1LjEwMjIgMTAzLjI4NSA5Ni42NjY1TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMMTAzLjI4NSA5Ni42NjY1QzEwMS45MjggOTguMjIzNyAxMDAuNTA2IDk5LjcyMzcgOTkuMDIwNiAxMDEuMTU5TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMOTkuMDIwNyAxMDEuMTU5Qzk3LjUzNDkgMTAyLjU5NSA5NS45ODQ5IDEwMy45NjcgOTQuMzg0OSAxMDUuMjY3TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMOTQuMzg0OSAxMDUuMjY3QzkyLjc3NzggMTA2LjU2NyA5MS4xMjA2IDEwNy43OTUgODkuNDA2NCAxMDguOTUyTDQ5LjY5OTIgNTAuMDg4VjUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODI1TDg5LjQwNjQgMTA4Ljk0N0M4Ny42OTIxIDExMC4xMDQgODUuOTM0OSAxMTEuMTgyIDg0LjEyNzggMTEyLjE4Mkw0OS43MDY0IDUwLjA3NTNINDkuNjk5MlY1MC4wODI1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwOEw4NC4xMjA2IDExMi4xODhDODIuMzEzNSAxMTMuMTg4IDgwLjQ2MzUgMTE0LjEwOSA3OC41Nzc4IDExNC45NTJMNDkuNjk5MiA1MC4wODhWNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMNzguNTc3OCAxMTQuOTQ1Qzc2LjY5MjEgMTE1Ljc4OCA3NC43NzA2IDExNi41NDUgNzIuODEzNSAxMTcuMjE3TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg2IDUwLjA4MjVMNzIuODEyOCAxMTcuMjE4QzcwLjg1NTcgMTE3Ljg5IDY4Ljg3NzEgMTE4LjQ3NSA2Ni44NyAxMTguOTc1TDQ5LjY5MTQgNTAuMDc1M0g0OS42OTg2VjUwLjA4MjVaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDY2Ljg3NzggMTE4Ljk4MUM2NC44NzA2IDExOS40ODEgNjIuODQ5MiAxMTkuODk1IDYwLjgwNjQgMTIwLjIxN0w0OS42OTkyIDUwLjA4OFY1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwOEw2MC44MDY0IDEyMC4yMTdDNTguNzYzNSAxMjAuNTM4IDU2LjcxMzUgMTIwLjc3NCA1NC42NDkyIDEyMC45MTdMNDkuNjk5MiA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NiA1MC4wODA4TDU0LjY0NiAxMjAuOTE3QzUyLjU4MTcgMTIxLjA1OSA1MC41MTc0IDEyMS4xMTcgNDguNDUzMSAxMjEuMDgxTDQ5LjY5NiA1MC4wODhWNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTgxIDUwLjA4MDhMNDguNDU1MiAxMjEuMDc0QzQ2LjM5MSAxMjEuMDM4IDQ0LjMyNjcgMTIwLjkwOSA0Mi4yNjk1IDEyMC42OTVMNDkuNjkxIDUwLjA4MDhINDkuNjk4MVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg0IDUwLjA4MDhMNDIuMjc3IDEyMC42OTVDNDAuMjE5OSAxMjAuNDgxIDM4LjE3NyAxMjAuMTc0IDM2LjE0ODQgMTE5Ljc4MUw0OS42OTg0IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2NCA1MC4wODA4TDM2LjE0NjQgMTE5Ljc4MUMzNC4xMTc5IDExOS4zODggMzIuMTEwNyAxMTguOTAyIDMwLjEyNSAxMTguMzM4TDQ5LjY5NjQgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTY4IDUwLjA4MDhMMzAuMTI1MyAxMTguMzM4QzI4LjEzOTYgMTE3Ljc2NyAyNi4xODI1IDExNy4xMDkgMjQuMjUzOSAxMTYuMzc0TDQ5LjcwMzkgNTAuMDgwOEg0OS42OTY4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5ODkgNTAuMDgwOEwyNC4yNDg5IDExNi4zNzRDMjIuMzIwMyAxMTUuNjMxIDIwLjQyNzUgMTE0LjgwOSAxOC41NzAzIDExMy45MDJMNDkuNjk4OSA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NjQgNTAuMDgwOEwxOC41Njc5IDExMy45MDJDMTYuNzEwNyAxMTIuOTk1IDE0Ljg5NjQgMTEyLjAwOSAxMy4xMjUgMTEwLjk0NUw0OS42OTY0IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2NyA1MC4wODA4TDEzLjEyNTIgMTEwLjk0NUMxMS4zNTM4IDEwOS44ODEgOS42MzIzNyAxMDguNzM4IDcuOTYwOTQgMTA3LjUyNEw0OS42OTY3IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MyA1MC4wODA4TDcuOTU1NDcgMTA3LjUyNEM2LjI4NDA0IDEwNi4zMDkgNC42Njk3NSAxMDUuMDI0IDMuMTA1NDcgMTAzLjY2N0w0OS42OTEyIDUwLjA4MDhINDkuNjk4M1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTk3IDUwLjA4MDhMMy4xMTM5NSAxMDMuNjY3QzEuNTU2ODEgMTAyLjMwOSAwLjA1NjgwNzkgMTAwLjg4OCAtMS4zNzg5MSA5OS40MDIyTDQ5LjY5OTcgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTc0IDUwLjA4MDhMLTEuMzgxMTQgOTkuNDAyMkMtMi44MTY4NSA5Ny45MTY1IC00LjE4ODI4IDk2LjM2NjUgLTUuNDg4MjggOTQuNzY2NUw0OS42OTc0IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5NiA1MC4wODA4TC01LjQ4NjE2IDk0Ljc2NjVDLTYuNzg2MTYgOTMuMTU5NCAtOC4wMTQ3MyA5MS41MDIyIC05LjE3MTg4IDg5Ljc4NzlMNDkuNjkyNCA1MC4wODA4SDQ5LjY5OTZaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk3IDUwLjA4MDhMLTkuMTc0NDQgODkuNzg4Qy0xMC4zMzE2IDg4LjA3MzcgLTExLjQxMDIgODYuMzA5NCAtMTIuNDEwMiA4NC41MDIyTDQ5LjY5NyA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPGcgZmlsdGVyPSJ1cmwoI2ZpbHRlcjBfZl84NTEwXzgzMzgpIj4KPHBhdGggZD0iTTQ5LjY5OTYgNTAuMDgwOEwtMTIuNDA3NiA4NC41MDIyQy0xMy40MDc2IDgyLjY5NTEgLTE0LjMyOSA4MC44NDUxIC0xNS4xNzE5IDc4Ljk1OTRMNDkuNjkyNCA1MC4wODA4SDQ5LjY5OTZaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk3NSA1MC4wODA4TC0xNS4xNzM5IDc4Ljk1OTRDLTE2LjAxNjcgNzcuMDczNyAtMTYuNzczOSA3NS4xNTIyIC0xNy40NDUzIDczLjE5NTFMNDkuNjkwNCA1MC4wODA4SDQ5LjY5NzVaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2OSA1MC4wODA4TC0xNy40NDYgNzMuMTk1MUMtMTguMTE3NCA3MS4yNDUxIC0xOC43MDMxIDY5LjI1OTQgLTE5LjIwMzEgNjcuMjU5NEw0OS42OTY5IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MiA1MC4wODA4TC0xOS4yMDE4IDY3LjI1OTRDLTE5LjcwMTggNjUuMjUyMiAtMjAuMTE2MSA2My4yMzA4IC0yMC40Mzc1IDYxLjE4OEw0OS42OTExIDUwLjA4MDhINDkuNjk4MloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTk3IDUwLjA4MDhMLTIwLjQyODkgNjEuMTg4Qy0yMC43NTAzIDU5LjE0NTEgLTIwLjk4NiA1Ny4wOTUxIC0yMS4xMjg5IDU1LjAzMDhMNDkuNzA2OCA1MC4wODA4SDQ5LjY5OTdaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk3OSA1MC4wODIxTC0yMS4xMzc5IDU1LjAzMjFDLTIxLjI4MDcgNTIuOTY3OCAtMjEuMzM3OSA1MC45MDM1IC0yMS4zMDIxIDQ4LjgzOTJMNDkuNjkwNyA1MC4wODIxSDQ5LjY5NzlaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2IDUwLjA4MkwtMjEuMjk2OSA0OC44MzkyQy0yMS4yNjEyIDQ2Ljc3NDkgLTIxLjEzMjYgNDQuNzEwNiAtMjAuOTE4MyA0Mi42NTM0TDQ5LjY5NiA1MC4wNzQ5VjUwLjA4MloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTYzIDUwLjA4MTdMLTIwLjkxOCA0Mi42NjAzQy0yMC43MDM3IDQwLjYwMzIgLTIwLjM5NjUgMzguNTYwMyAtMjAuMDAzNyAzNi41MzE3TDQ5LjY5NjMgNTAuMDgxN1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkzIDUwLjA4MTlMLTIwLjAwNzggMzYuNTMxOUMtMTkuNjE1IDM0LjUwMzQgLTE5LjEyOTIgMzIuNDk2MiAtMTguNTY1IDMwLjUxMDVMNDkuNjkyMiA1MC4wODE5SDQ5LjY5OTNaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NiA1MC4wODAxTC0xOC41NTg2IDMwLjUwODZDLTE3Ljk4NzIgMjguNTIyOSAtMTcuMzMgMjYuNTY1OCAtMTYuNTk0MyAyNC42MzcyTDQ5LjY5ODYgNTAuMDg3MlY1MC4wODAxWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTEgNTAuMDgyMkwtMTYuNTkzOCAyNC42MzIyQy0xNS44NTA5IDIyLjcwMzYgLTE1LjAyOTUgMjAuODEwOCAtMTQuMTIyMyAxOC45NTM2TDQ5LjY5OTEgNTAuMDgyMloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTY0IDUwLjA4MTRMLTE0LjEyNSAxOC45NTI5Qy0xMy4yMTc5IDE3LjA5NTcgLTEyLjIzMjEgMTUuMjgxNCAtMTEuMTY3OSAxMy41MUw0OS42OTY0IDUwLjA4MTRaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2MyA1MC4wODExTC0xMS4xNjggMTMuNTA5NkMtMTAuMTAzNyAxMS43MzgyIC04Ljk2MDgzIDEwLjAxNjggLTcuNzQ2NTQgOC4zNDUzNEw0OS42OTYzIDUwLjA4MTFaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2MSA1MC4wODE4TC03Ljc1MzkxIDguMzQ2MDlDLTYuNTM5NjIgNi42NzQ2NiAtNS4yNTM5MSA1LjA2MDM4IC0zLjg5Njc2IDMuNDk2MDlMNDkuNjg4OSA1MC4wODE4SDQ5LjY5NjFaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MyA1MC4wODI1TC0zLjg5NDUzIDMuNDk2NzZDLTIuNTM3MzkgMS45Mzk2MiAtMS4xMTU5NiAwLjQzOTYyIDAuMzY5NzU0IC0wLjk5NjA5NEw0OS42OTEyIDUwLjA4MjVINDkuNjk4M1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTk3IDUwLjA4MjRMMC4zNzEwOTQgLTAuOTk2MTI5QzEuODU2ODEgLTIuNDMxODQgMy40MDY4MSAtMy44MDMyNyA1LjAxMzk1IC01LjEwMzI3TDQ5LjY5OTcgNTAuMDgyNFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTc0IDUwLjA4MjRMNS4wMTE3MiAtNS4xMDMzNUM2LjYxODg2IC02LjQwMzM1IDguMjc2IC03LjYzMTkyIDkuOTkwMjkgLTguNzg5MDZMNDkuNjk3NCA1MC4wNzUyVjUwLjA4MjRaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MyA1MC4wODE0TDkuOTkyMTkgLTguNzkwMDRDMTEuNzA2NSAtOS45NDcxOCAxMy40NjM2IC0xMS4wMjU4IDE1LjI3MDggLTEyLjAyNThMNDkuNjkyMiA1MC4wODE0SDQ5LjY5OTNaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MSA1MC4wODA3TDE1LjI2OTUgLTEyLjAyNjVDMTcuMDc2NyAtMTMuMDI2NSAxOC45MjY3IC0xMy45NDc5IDIwLjgxMjQgLTE0Ljc5MDhMNDkuNjkxIDUwLjA3MzVINDkuNjk4MVY1MC4wODA3WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5ODIgNTAuMDgwOEwyMC44MTI1IC0xNC43OTA2QzIyLjY5ODIgLTE1LjYzMzQgMjQuNjE5NiAtMTYuMzkwNiAyNi41NzY4IC0xNy4wNjJMNDkuNjkxMSA1MC4wNzM3SDQ5LjY5ODJWNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTk2IDUwLjA4MTRMMjYuNTc4MSAtMTcuMDU0M0MyOC41MjgxIC0xNy43MjU3IDMwLjUxMzggLTE4LjMxMTQgMzIuNTIxIC0xOC44MTE0TDQ5LjY5OTYgNTAuMDg4NlY1MC4wODE0WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5ODEgNTAuMDc5OEwzMi41MTk1IC0xOC44MjAyQzM0LjUyNjcgLTE5LjMyMDIgMzYuNTQ4MSAtMTkuNzM0NSAzOC41OTEgLTIwLjA1NTlMNDkuNjk4MSA1MC4wNzk4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NyA1MC4wODA4TDM4LjU4OTggLTIwLjA0NzhDNDAuNjMyNyAtMjAuMzY5MiA0Mi42ODI3IC0yMC42MDQ5IDQ0Ljc0NyAtMjAuNzQ3OEw0OS42OTcgNTAuMDg3OVY1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NjEgNTAuMDgxMkw0NC43NDYxIC0yMC43NTQ2QzQ2LjgxMDQgLTIwLjg5NzQgNDguODc0NyAtMjAuOTU0NiA1MC45MzkgLTIwLjkxODhMNDkuNjk2MSA1MC4wNzRWNTAuMDgxMloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDRMNTAuOTQyMSAtMjAuOTEyNUM1My4wMDY0IC0yMC44NzY4IDU1LjA3MDYgLTIwLjc0ODIgNTcuMTI3OCAtMjAuNTMzOUw0OS43MDY0IDUwLjA4MDRINDkuNjk5MloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MTNMNTcuMTIwNiAtMjAuNTMzQzU5LjE3NzggLTIwLjMxODcgNjEuMjIwNiAtMjAuMDExNSA2My4yNDkyIC0xOS42MTg3TDQ5LjY5OTIgNTAuMDgxM1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MjJMNjMuMjQ5MiAtMTkuNjE3OEM2NS4yNzc4IC0xOS4yMjQ5IDY3LjI4NDkgLTE4LjczOTIgNjkuMjcwNiAtMTguMTc0OUw0OS42OTkyIDUwLjA4MjJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NiA1MC4wODE4TDY5LjI3IC0xOC4xNzUzQzcxLjI1NTcgLTE3LjYwMzkgNzMuMjEyOCAtMTYuOTQ2NyA3NS4xNDE0IC0xNi4yMTFMNDkuNjkxNCA1MC4wODE4SDQ5LjY5ODZaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NiA1MC4wODE5TDc1LjE0MTQgLTE2LjIxMDlDNzcuMDcgLTE1LjQ2ODEgNzguOTYyOCAtMTQuNjQ2NyA4MC44MiAtMTMuNzM5NUw0OS42OTE0IDUwLjA4MTlINDkuNjk4NloiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MjVMODAuODI3OCAtMTMuNzM4OUM4Mi42ODQ5IC0xMi44MzE3IDg0LjQ5OTIgLTExLjg0NiA4Ni4yNzA2IC0xMC43ODE3TDQ5LjY5OTIgNTAuMDgyNVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDJMODYuMjcwNiAtMTAuNzg0MUM4OC4wNDIxIC05LjcxOTc3IDg5Ljc2MzUgLTguNTc2OTEgOTEuNDM0OSAtNy4zNjI2M0w0OS42OTkyIDUwLjA4MDJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODIzTDkxLjQzNDkgLTcuMzYwNkM5My4xMDY0IC02LjE0NjMxIDk0LjcyMDYgLTQuODYwNiA5Ni4yODQ5IC0zLjUwMzQ1TDQ5LjY5OTIgNTAuMDgyM1oiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA3OTlMOTYuMjg0OSAtMy41MTI5NEM5Ny44NDIxIC0yLjE1NTggOTkuMzQyMSAtMC43MzQzNjggMTAwLjc3OCAwLjc1MTM0N0w0OS42OTkyIDUwLjA3MjhWNTAuMDc5OVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MTlMMTAwLjc3OCAwLjc1MzI5NkMxMDIuMjE0IDIuMjM5MDEgMTAzLjU4NSAzLjc4OTAxIDEwNC44ODUgNS4zOTYxNUw0OS42OTkyIDUwLjA4MTlaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODE4TDEwNC44NzggNS4zOTYxMkMxMDYuMTc4IDcuMDAzMjYgMTA3LjQwNiA4LjY2MDQgMTA4LjU2NCAxMC4zNzQ3TDQ5LjY5OTIgNTAuMDgxOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg2IDUwLjA4MDlMMTA4LjU2MyAxMC4zNzM4QzEwOS43MiAxMi4wODgxIDExMC43OTkgMTMuODQ1MiAxMTEuNzk5IDE1LjY1MjNMNDkuNjkxNCA1MC4wNzM4SDQ5LjY5ODZWNTAuMDgwOVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA3OTlMMTExLjgwNiAxNS42NTg0QzExMi44MDYgMTcuNDY1NiAxMTMuNzI4IDE5LjMxNTYgMTE0LjU3MSAyMS4yMDEzTDQ5LjcwNjQgNTAuMDc5OUg0OS42OTkyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgxMUwxMTQuNTYzIDIxLjIwMjVDMTE1LjQwNiAyMy4wODgyIDExNi4xNjMgMjUuMDA5NyAxMTYuODM1IDI2Ljk2NjhMNDkuNjk5MiA1MC4wODExWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5ODYgNTAuMDgxM0wxMTYuODM0IDI2Ljk2N0MxMTcuNTA2IDI4LjkxNyAxMTguMDkxIDMwLjkwMjggMTE4LjU5MSAzMi45MDk5TDQ5LjY5MTQgNTAuMDg4NUw0OS42OTg2IDUwLjA4MTNaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODAzTDExOC41OTkgMzIuOTAxN0MxMTkuMDk5IDM0LjkwODkgMTE5LjUxNCAzNi45MzAzIDExOS44MzUgMzguOTczMkw0OS42OTkyIDUwLjA4MDNaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NiA1MC4wODAzTDExOS44MjcgMzguOTczMUMxMjAuMTQ5IDQxLjAxNiAxMjAuMzg0IDQzLjA2NiAxMjAuNTI3IDQ1LjEzMDNMNDkuNjkxNCA1MC4wODAzSDQ5LjY5ODZaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODExTDEyMC41MzUgNDUuMTMxMUMxMjAuNjc4IDQ3LjE5NTQgMTIwLjczNSA0OS4yNTk3IDEyMC42OTkgNTEuMzI0TDQ5LjcwNjQgNTAuMDgxMUg0OS42OTkyWiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwOEwxMjAuNjkyIDUxLjMyMzdDMTIwLjY1NiA1My4zODggMTIwLjUyOCA1NS40NTIyIDEyMC4zMTQgNTcuNTA5NEw0OS42OTkyIDUwLjA4OFY1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwOEwxMjAuMzE0IDU3LjUwMjJDMTIwLjA5OSA1OS41NTk0IDExOS43OTIgNjEuNjAyMiAxMTkuMzk5IDYzLjYzMDhMNDkuNjk5MiA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwOEwxMTkuMzk5IDYzLjYzMDhDMTE5LjAwNiA2NS42NTk0IDExOC41MjEgNjcuNjY2NSAxMTcuOTU2IDY5LjY1MjJMNDkuNjk5MiA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgyNUwxMTcuOTU2IDY5LjY1MzlDMTE3LjM4NSA3MS42Mzk2IDExNi43MjggNzMuNTk2NyAxMTUuOTkyIDc1LjUyNTNMNDkuNjk5MiA1MC4wNzUzVjUwLjA4MjVaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDExNS45OTIgNzUuNTMwOEMxMTUuMjQ5IDc3LjQ1OTQgMTE0LjQyOCA3OS4zNTIyIDExMy41MjEgODEuMjA5NEw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDExMy41MjEgODEuMjA5NEMxMTIuNjEzIDgzLjA2NjUgMTExLjYyOCA4NC44ODA4IDExMC41NjMgODYuNjUyMkw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDExMC41NjMgODYuNjUyMkMxMDkuNDk5IDg4LjQyMzcgMTA4LjM1NiA5MC4xNDUxIDEwNy4xNDIgOTEuODE2NUw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDEwNy4xNDIgOTEuODE2NUMxMDUuOTI4IDkzLjQ4NzkgMTA0LjY0MiA5NS4xMDIyIDEwMy4yODUgOTYuNjY2NUw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDEwMy4yODUgOTYuNjY2NUMxMDEuOTI4IDk4LjIyMzcgMTAwLjUwNiA5OS43MjM3IDk5LjAyMDYgMTAxLjE1OUw0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDk5LjAyMDcgMTAxLjE1OUM5Ny41MzQ5IDEwMi41OTUgOTUuOTg0OSAxMDMuOTY3IDk0LjM4NDkgMTA1LjI2N0w0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDk0LjM4NDkgMTA1LjI2N0M5Mi43Nzc4IDEwNi41NjcgOTEuMTIwNiAxMDcuNzk1IDg5LjQwNjQgMTA4Ljk1Mkw0OS42OTkyIDUwLjA4OFY1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgyNUw4OS40MDY0IDEwOC45NDdDODcuNjkyMSAxMTAuMTA0IDg1LjkzNDkgMTExLjE4MiA4NC4xMjc4IDExMi4xODJMNDkuNzA2NCA1MC4wNzUzSDQ5LjY5OTJWNTAuMDgyNVoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMODQuMTIwNiAxMTIuMTg4QzgyLjMxMzUgMTEzLjE4OCA4MC40NjM1IDExNC4xMDkgNzguNTc3OCAxMTQuOTUyTDQ5LjY5OTIgNTAuMDg4VjUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5MiA1MC4wODA4TDc4LjU3NzggMTE0Ljk0NUM3Ni42OTIxIDExNS43ODggNzQuNzcwNiAxMTYuNTQ1IDcyLjgxMzUgMTE3LjIxN0w0OS42OTkyIDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NiA1MC4wODI1TDcyLjgxMjggMTE3LjIxOEM3MC44NTU3IDExNy44OSA2OC44NzcxIDExOC40NzUgNjYuODcgMTE4Ljk3NUw0OS42OTE0IDUwLjA3NTNINDkuNjk4NlY1MC4wODI1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTIgNTAuMDgwOEw2Ni44Nzc4IDExOC45ODFDNjQuODcwNiAxMTkuNDgxIDYyLjg0OTIgMTE5Ljg5NSA2MC44MDY0IDEyMC4yMTdMNDkuNjk5MiA1MC4wODhWNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTkyIDUwLjA4MDhMNjAuODA2NCAxMjAuMjE3QzU4Ljc2MzUgMTIwLjUzOCA1Ni43MTM1IDEyMC43NzQgNTQuNjQ5MiAxMjAuOTE3TDQ5LjY5OTIgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTYgNTAuMDgwOEw1NC42NDYgMTIwLjkxN0M1Mi41ODE3IDEyMS4wNTkgNTAuNTE3NCAxMjEuMTE3IDQ4LjQ1MzEgMTIxLjA4MUw0OS42OTYgNTAuMDg4VjUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4MSA1MC4wODA4TDQ4LjQ1NTIgMTIxLjA3NEM0Ni4zOTEgMTIxLjAzOCA0NC4zMjY3IDEyMC45MDkgNDIuMjY5NSAxMjAuNjk1TDQ5LjY5MSA1MC4wODA4SDQ5LjY5ODFaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk4NCA1MC4wODA4TDQyLjI3NyAxMjAuNjk1QzQwLjIxOTkgMTIwLjQ4MSAzOC4xNzcgMTIwLjE3NCAzNi4xNDg0IDExOS43ODFMNDkuNjk4NCA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NjQgNTAuMDgwOEwzNi4xNDY0IDExOS43ODFDMzQuMTE3OSAxMTkuMzg4IDMyLjExMDcgMTE4LjkwMiAzMC4xMjUgMTE4LjMzOEw0OS42OTY0IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk2OCA1MC4wODA4TDMwLjEyNTMgMTE4LjMzOEMyOC4xMzk2IDExNy43NjcgMjYuMTgyNSAxMTcuMTA5IDI0LjI1MzkgMTE2LjM3NEw0OS43MDM5IDUwLjA4MDhINDkuNjk2OFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTg5IDUwLjA4MDhMMjQuMjQ4OSAxMTYuMzc0QzIyLjMyMDMgMTE1LjYzMSAyMC40Mjc1IDExNC44MDkgMTguNTcwMyAxMTMuOTAyTDQ5LjY5ODkgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00OS42OTY0IDUwLjA4MDhMMTguNTY3OSAxMTMuOTAyQzE2LjcxMDcgMTEyLjk5NSAxNC44OTY0IDExMi4wMDkgMTMuMTI1IDExMC45NDVMNDkuNjk2NCA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NjcgNTAuMDgwOEwxMy4xMjUyIDExMC45NDVDMTEuMzUzOCAxMDkuODgxIDkuNjMyMzcgMTA4LjczOCA3Ljk2MDk0IDEwNy41MjRMNDkuNjk2NyA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5ODMgNTAuMDgwOEw3Ljk1NTQ3IDEwNy41MjRDNi4yODQwNCAxMDYuMzA5IDQuNjY5NzUgMTA1LjAyNCAzLjEwNTQ3IDEwMy42NjdMNDkuNjkxMiA1MC4wODA4SDQ5LjY5ODNaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk5NyA1MC4wODA4TDMuMTEzOTUgMTAzLjY2N0MxLjU1NjgxIDEwMi4zMDkgMC4wNTY4MDc5IDEwMC44ODggLTEuMzc4OTEgOTkuNDAyMkw0OS42OTk3IDUwLjA4MDhaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNNDkuNjk3NCA1MC4wODA4TC0xLjM4MTE0IDk5LjQwMjJDLTIuODE2ODUgOTcuOTE2NSAtNC4xODgyOCA5Ni4zNjY1IC01LjQ4ODI4IDk0Ljc2NjVMNDkuNjk3NCA1MC4wODA4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5OTYgNTAuMDgwOEwtNS40ODYxNiA5NC43NjY1Qy02Ljc4NjE2IDkzLjE1OTQgLTguMDE0NzMgOTEuNTAyMiAtOS4xNzE4OCA4OS43ODc5TDQ5LjY5MjQgNTAuMDgwOEg0OS42OTk2WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTQ5LjY5NyA1MC4wODA4TC05LjE3NDQ0IDg5Ljc4OEMtMTAuMzMxNiA4OC4wNzM3IC0xMS40MTAyIDg2LjMwOTQgLTEyLjQxMDIgODQuNTAyMkw0OS42OTcgNTAuMDgwOFoiIGZpbGw9IndoaXRlIi8+CjwvZz4KPC9nPgo8L2c+CjxkZWZzPgo8ZmlsdGVyIGlkPSJmaWx0ZXIwX2ZfODUxMF84MzM4IiB4PSItMzguNDU1NCIgeT0iLTM4LjA3MjEiIHdpZHRoPSIxNzYuMzA5IiBoZWlnaHQ9IjE3Ni4zMDYiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj4KPGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz4KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz4KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iOC41NzE0MyIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzg1MTBfODMzOCIvPgo8L2ZpbHRlcj4KPGNsaXBQYXRoIGlkPSJjbGlwMF84NTEwXzgzMzgiPgo8cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0id2hpdGUiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K"};
+      config.getSettings=function(){return SITE_SETTINGS;};
+      config.getCounter=function(){return SITE_SETTINGS.yandexMetrikaId;};
+      window.__conversiaMax=window.ConversiaMax.install(config);}
+      if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start,{once:true});
+      else start();})();</script>
+<!-- /lay-004d0e3537 -->
+
+<script id="wrap-ae2623768b">
+document.addEventListener('DOMContentLoaded',function(){
+  var WA_SVG='<svg viewBox="0 0 32 32" focusable="false" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"></circle><path fill="#FFFFFF" d="M23.35 8.62A9.55 9.55 0 0 0 16.57 5.9c-5.3 0-9.6 4.3-9.6 9.61 0 1.69.44 3.34 1.28 4.8L6.9 25.1l4.92-1.29a9.56 9.56 0 0 0 4.75 1.21h.01c5.3 0 9.61-4.31 9.61-9.61a9.54 9.54 0 0 0-2.84-6.79Zm-6.78 14.77h-.01a7.93 7.93 0 0 1-4.03-1.1l-.29-.17-2.92.77.78-2.85-.19-.29a7.96 7.96 0 0 1-1.22-4.24c0-4.39 3.57-7.97 7.97-7.97 2.13 0 4.13.83 5.64 2.34a7.92 7.92 0 0 1 2.34 5.64c0 4.4-3.58 7.97-8.07 7.87Zm4.37-5.95c-.24-.12-1.43-.7-1.65-.77-.22-.08-.38-.12-.54.12-.16.24-.62.77-.75.93-.14.16-.27.18-.51.06-.24-.12-1.01-.37-1.93-1.2-.71-.64-1.2-1.43-1.34-1.67-.14-.24-.01-.37.11-.49.1-.1.24-.27.35-.4.12-.14.16-.24.24-.4.08-.15.04-.29-.02-.4-.06-.12-.54-1.3-.74-1.78-.19-.46-.39-.39-.54-.4h-.46c-.16 0-.4.06-.61.29-.22.24-.82.8-.82 1.95 0 1.15.84 2.26.95 2.42.12.16 1.64 2.5 3.96 3.5.55.24.98.39 1.32.49.56.17 1.07.15 1.47.09.44-.07 1.43-.58 1.63-1.15.2-.57.2-1.05.14-1.15-.05-.1-.21-.15-.45-.27Z"></path></svg>';
+  var TG_SVG='<svg viewBox="0 0 32 32" focusable="false" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#2AABEE"></circle><path fill="#FFFFFF" d="M24.45 9.27 22.1 22.06c-.18.91-.67 1.14-1.35.71l-3.75-2.77-1.81 1.75c-.2.2-.37.37-.76.37l.27-3.84 6.99-6.31c.31-.27-.06-.42-.47-.15l-8.65 5.44-3.73-1.17c-.81-.26-.83-.81.17-1.2l14.57-5.62c.67-.25 1.26.16 1.04 1Z"></path></svg>';
+
+  function syncLabelsAndIcons(){
+    document.querySelectorAll('.btn-max[data-max-button]').forEach(function(button){
+      var label=button.lastChild;
+      if(label && label.nodeType===3 && /^(?:Написать в )?MAX$/.test(label.nodeValue.trim())) label.nodeValue='Написать в Max';
+    });
+    document.querySelectorAll('.btn.btn-wa').forEach(function(btn){
+      if(!btn.querySelector('svg,img')){
+        btn.insertAdjacentHTML('afterbegin','<span class="btn-icon btn-icon-wa" aria-hidden="true">'+WA_SVG+'</span>');
+      }
+    });
+    document.querySelectorAll('.btn.btn-tg').forEach(function(btn){
+      if(!btn.querySelector('svg,img')){
+        btn.insertAdjacentHTML('afterbegin','<span class="btn-icon btn-icon-tg" aria-hidden="true">'+TG_SVG+'</span>');
+      }
+    });
+    document.querySelectorAll('.conversia-max-sticky-toggle').forEach(function(toggle){
+      if(toggle.querySelector('.msg-toggle-icons')) return;
+      var sticky=toggle.closest('.sticky-messengers');
+      var maxImg=sticky && sticky.querySelector('.btn-max[data-max-button] img.max-icon');
+      var wrap=document.createElement('span');
+      wrap.className='msg-toggle-icons';
+      wrap.setAttribute('aria-hidden','true');
+      wrap.innerHTML=WA_SVG+TG_SVG;
+      if(maxImg && maxImg.getAttribute('src')){
+        var mi=document.createElement('img');
+        mi.alt='';
+        mi.setAttribute('aria-hidden','true');
+        mi.src=maxImg.getAttribute('src');
+        wrap.appendChild(mi);
+      }
+      toggle.insertBefore(wrap,toggle.firstChild);
+    });
+  }
+  syncLabelsAndIcons();
+
+  document.querySelectorAll('.sticky-messengers').forEach(function(sticky){
+    new MutationObserver(syncLabelsAndIcons).observe(sticky,{childList:true});
+  });
+
+  function closeOpenStickies(returnFocus){
+    document.querySelectorAll('.sticky-messengers.is-open').forEach(function(sticky){
+      var toggle=sticky.querySelector('.sticky-messenger-toggle[aria-expanded="true"]')||sticky.querySelector('.sticky-messenger-toggle');
+      if(toggle && sticky.classList.contains('is-open')){
+        toggle.click();
+        if(returnFocus){ try{ toggle.focus(); }catch(_){} }
+      } else {
+        sticky.classList.remove('is-open');
+      }
+    });
+  }
+
+  document.addEventListener('click',function(event){
+    if(!document.querySelector('.sticky-messengers.is-open')) return;
+    if(event.target && event.target.closest && event.target.closest('.sticky-messengers')) return;
+    closeOpenStickies(false);
+  });
+
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape' && document.querySelector('.sticky-messengers.is-open')){
+      event.preventDefault();
+      closeOpenStickies(true);
+    }
+  });
+
+  var cfg=(typeof SITE_SETTINGS==='object' && SITE_SETTINGS)?SITE_SETTINGS:null;
+  if(cfg){
+    var specialist=String(cfg.psychicName||cfg.consultantName||'').trim();
+    if(specialist){
+      document.querySelectorAll('[alt*="{{NAME}}"],[title*="{{NAME}}"]').forEach(function(el){
+        if(el.hasAttribute('alt')) el.setAttribute('alt',el.getAttribute('alt').replace(/\{\{NAME\}\}/g,specialist));
+        if(el.hasAttribute('title')) el.setAttribute('title',el.getAttribute('title').replace(/\{\{NAME\}\}/g,specialist));
+      });
+    }
+    var contactTg=document.getElementById('contactTg');
+    if(contactTg && !document.getElementById('contactMax') && cfg.maxEnabled===true && typeof cfg.maxUrl==='string'){
+      var rawMax=cfg.maxUrl.trim();
+      var validMax='';
+      try{
+        var parsed=new URL(rawMax);
+        if(parsed.protocol==='https:' && (parsed.hostname==='max.ru'||parsed.hostname==='web.max.ru') && !parsed.port && !parsed.username && !parsed.password && !/[\s\\\u0000-\u001f\u007f]/.test(rawMax)){
+          validMax=rawMax;
+        }
+      }catch(_){}
+      var tgLi=contactTg.closest('li');
+      if(validMax && tgLi){
+        var ua=String((navigator && navigator.userAgent)||'');
+        var isMob=/Android|iPhone|iPad|iPod/i.test(ua)||(/Macintosh/i.test(ua) && Number((navigator && navigator.maxTouchPoints)||0)>1);
+        var targetMax=validMax;
+        if(isMob){
+          try{
+            var u2=new URL(validMax);
+            var uid=u2.hostname==='web.max.ru'?u2.searchParams.get('userId'):'';
+            if(/^\d+$/.test(uid||'')) targetMax='max://max.ru/:push?uid='+uid;
+          }catch(_){}
+        }
+        var li=document.createElement('li');
+        li.appendChild(document.createTextNode('Max: '));
+        var a=document.createElement('a');
+        a.id='contactMax';
+        a.textContent='Написать в Max';
+        var vis=window.__METRIKA_MESSENGER_VISIBLE__===true;
+        if(vis){
+          a.href=targetMax;
+          if(!(isMob && targetMax.indexOf('max://max.ru/:push?uid=')===0)){
+            a.target='_blank';
+            a.rel='noopener noreferrer';
+          }
+        } else {
+          a.setAttribute('role','button');
+          a.setAttribute('tabindex','0');
+        }
+        function openContactMax(ev){
+          ev.preventDefault();
+          ev.stopPropagation();
+          if(document.body.classList.contains('contacts-locked')) return;
+          if(window.__METRIKA_MESSENGER_VISIBLE__===true && typeof window.ym==='function' && cfg.yandexMetrikaId){
+            try{ window.ym(Number(cfg.yandexMetrikaId),'reachGoal','max_click'); }catch(_){}
+          }
+          try{
+            if(window.__siteStatsTracker && typeof window.__siteStatsTracker.track==='function'){
+              Promise.resolve(window.__siteStatsTracker.track({channel:'max',moduleName:'direct-click',buttonLabel:'max'})).catch(function(){});
+            }
+          }catch(_){}
+          if(isMob && targetMax.indexOf('max://max.ru/:push?uid=')===0){
+            try{ window.location.href=targetMax; }catch(_){}
+          } else {
+            var w=null;
+            try{ w=window.open(targetMax,'_blank'); }catch(_){}
+            if(w){ try{ w.opener=null; }catch(_){} }
+            else { try{ window.location.href=targetMax; }catch(_){} }
+          }
+        }
+        a.addEventListener('click',openContactMax);
+        a.addEventListener('keydown',function(ev){
+          if(ev.key==='Enter'||ev.key===' ') openContactMax(ev);
+        });
+        li.appendChild(a);
+        tgLi.insertAdjacentElement('afterend',li);
+      }
+    }
+  }
+},{once:true});
+</script>
+</body>
+</html>
